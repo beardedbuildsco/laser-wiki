@@ -266,7 +266,7 @@ This is where enclosures, cameras, air assist in the box, and 20 W+ beams show u
 
 *Image: Creality*
 
-**$899 for the 22 W single unit** at Creality Falcon (Basic Kits $949 and $959; All-in-one Kits $999; single-unit compare-at $1,099). **Sold out on crealityfalcon.com when checked** (prices checked Nov 21, 2026)
+**$899 for the 22 W single unit** at Creality Falcon (Basic Kits $949 and $959; All-in-one Kits $999). **All variants showed as out of stock on crealityfalcon.com as of Nov 28, 2026.**
 
 - **Laser:** 22 W optical output, 455 nm diode (a 40 W Pro S exists above this tier)
 - **Work area:** 13.98 × 15.35 in per the US maker page (Creality's UK page lists 400 × 415 mm — confirm before you buy)

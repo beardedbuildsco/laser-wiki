@@ -259,7 +259,7 @@ Print this section and hang it near the machine.
 - OneLaser Wiki: [Laser cooling, temperature, and freeze mitigation](https://wiki.1laser.com/en/x-series/laser-cooling-temperature-freeze-mitigation) (X-Series)
 - OneLaser Wiki: [How to fill water tanks for the XT](https://wiki.1laser.com/en/x-series/how-to-fill-water-tanks) (the 10 °C antifreeze threshold)
 - OneLaser Wiki: [Cobra user's manual](https://wiki.1laser.com/onelaser-cobra/user-manual)
-- OneLaser: [Best antifreeze for laser engraver and cutter](https://www.1laser.com/blogs/topic/antifreeze-for-laser-engraver-cutter)
+- OneLaser: [Best antifreeze for laser engraver and cutter](https://www.1laser.com/blogs/topic/antifreeze-for-laser-engraver-cutter?sca_ref=10053141.1zp8EjLd81)
 - Thunder Laser USA: [Approved antifreeze](https://www.thunderlaserusa.com/knowledge/thunder-laser-approved-antifreeze)
 - Thunder Laser USA: [Cooling, temperature, and freeze mitigation](https://www.thunderlaserusa.com/knowledge/thunder-laser-cooling-temperature-freeze-mitigation)
 - Thunder Laser USA: [Laser water coolants and additives](https://www.thunderlaserusa.com/knowledge/laser-water-coolants-additives)
@@ -277,7 +277,7 @@ Print this section and hang it near the machine.
 - BRM Lasers: [What temperature should the water chiller be set to?](https://support.brmlasers.com/en/peripherals/water-chiller/what-temperature-should-the-water-chiller-be-set-to)
 - LightBurn forum: [Laser coolant freezing and breaking tube](https://forum.lightburnsoftware.com/t/laser-coolant-freezing-and-breaking-tube/126161)
 - LightBurn forum: [Running a CO₂ laser in winter / freezing temperatures](https://forum.lightburnsoftware.com/t/running-a-co2-laser-in-the-winter-freezing-temperatures/157136)
-- xTool: [Laser machine maintenance in the winter](https://www.xtool.com/blogs/xtool-academy/laser-maintenance-in-winter) (diode warm-up, condensation, and motion checks)
+- xTool: [Laser machine maintenance in the winter](https://www.xtool.com/blogs/xtool-academy/laser-maintenance-in-winter?ref=BEARDEDBUILDS) (diode warm-up, condensation, and motion checks)
 
 ## Go further
 
