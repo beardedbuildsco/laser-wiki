@@ -6,6 +6,8 @@ description: "Common LightBurn errors and fixes, including connection failures, 
 
 When LightBurn and the controller disagree, the symptoms look dramatic — but a short list of causes covers most shop-floor failures. Below are well-established issues and fixes. If your exact error string differs by controller, the *category* still usually applies.
 
+New to LightBurn? Start with the [beginner LightBurn tutorial](../lightburn/lightburn-basics.md), which covers setup, Start From, and framing, the basics most of these errors trace back to.
+
 <div class="bb-cta bb-cta--compact" markdown="1">
 **Course:** [Fix the fire drill, then learn the workflows properly in Master LightBurn.](https://course.beardedbuildsco.com/master-lightburn?utm_source=wiki&utm_medium=cta&utm_campaign=common-lightburn-errors)
 </div>
