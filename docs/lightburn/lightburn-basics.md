@@ -52,6 +52,10 @@ These are the things new LightBurn users fight with most. Each one has a section
 
 ## Step 2: Tour the workspace (just enough)
 
+![The LightBurn 2.2 main window with numbered labels on the workspace grid, the Edit tools toolbar on the left, the Cuts / Layers window, the Laser window, and the color palette along the bottom](../assets/lightburn-basics/lightburn-workspace-overview.webp){ loading=lazy }
+
+*The main LightBurn window. Docked windows can sit in different places on your screen.*
+
 - **Workspace / Edit window:** the grid where you draw and place artwork; it represents your machine's bed
 - **Edit tools:** select, draw, text, nodes
 - **Cuts / Layers window:** each color is a layer with its own settings (power, speed, mode). Double-click a layer to open the full **Cut Settings Editor**
@@ -60,6 +64,10 @@ These are the things new LightBurn users fight with most. Each one has a section
 - **Console window:** where GCode/GRBL machines show messages and errors (DSP and galvo controllers don't use it)
 - **Move window:** jog the head and set a User Origin
 - **Preview:** a simulation of exactly what LightBurn will send, including travel moves and an estimated time
+
+![The LightBurn Move window with labels on Get Position, the Move to Position X and Y boxes with the Go button, the jog arrows with a Home button in the middle, and the Distance and Speed fields](../assets/lightburn-basics/lightburn-move-window.webp){ loading=lazy }
+
+*The Move window: read the laser head's position, jump to an X/Y position, or jog the head.*
 
 You do not need every tool on day one. You need layers, Start From, Frame, and Start.
 
@@ -82,6 +90,10 @@ This is the setting behind most “it burned in the wrong spot” posts. **Start
 | **User Origin** | Relative to an origin you set (Set Origin in the Move window, or the controller's origin button on many DSP machines) | Repeatable fixtures without re-homing |
 
 The 9-dot **Job Origin** selector under Start From decides which corner, side, or center of the job sits at that point. It only matters for Current Position and User Origin — it's greyed out for Absolute Coords. Galvo machines don't show Start From at all; they always work in absolute coordinates.
+
+![The LightBurn Laser window with labels on the Start, Pause, and Stop buttons, the two Frame buttons, the Start From dropdown set to Absolute Coords, the 9-dot Job Origin selector, and the Devices button next to the device name Shop CO2](../assets/lightburn-basics/lightburn-laser-window.webp){ loading=lazy }
+
+*The Laser window: Start From and Job Origin decide where the job lands.*
 
 **Beginner rule:** pick one mode and stick with it until framing feels boring. If your machine homes, Absolute Coords is the most predictable. If it doesn't have homing switches, Current Position with a known Job Origin is the simpler habit.
 
@@ -108,6 +120,10 @@ The Laser window has two Frame buttons:
 - **Bounding Box Frame** traces a rectangle around everything you're sending.
 - **Rubber Band Frame** traces the tightest outline around the artwork, which is handier for odd shapes like a long diagonal or a triangle.
 
+![Two close-ups of the LightBurn Laser window showing the Bounding Box Frame button (square icon) and the Rubber Band Frame button (dashed circle icon), each with its tooltip and keyboard shortcut](../assets/lightburn-basics/lightburn-frame-buttons.webp){ loading=lazy }
+
+*The two Frame buttons. Hover over one to see what it does.*
+
 Use Frame with the lid behavior your machine expects, with the beam off or at tracing power only — know which framing mode you are using.
 
 **If the frame runs off the bed** or LightBurn warns the job is outside the work area, the usual causes are artwork placed outside the grey machine area, a work area in device settings that doesn't match the real bed, Current Position with art that extends past the head's travel, or rotary left enabled. Fixes are in [job outside the frame](../troubleshooting/common-lightburn-errors.md#job-outside-the-frame-outside-the-bed).
@@ -127,6 +143,14 @@ The most expensive LightBurn habit is guessing: run a job, it's too light, bump 
 3. Pick the best square, then test one other variable at a time (interval, passes).
 4. Save the winner in the **Library** window with **Create new from layer**, named so future you knows what it is: `Birch 3mm cut — Shop CO₂ — 2in lens`.
 
+![The LightBurn Material Test Generator dialog with labels on the Rows setting (Speed), the Columns setting (Power), the Preview, Frame, and Start buttons, the Edit Material Setting button, and the Output Size line](../assets/lightburn-basics/lightburn-material-test.webp){ loading=lazy }
+
+*Material Test: rows vary speed, columns vary power.*
+
+![The LightBurn Material Library window with labels on Select Library, Assign, Create new from layer, and Manage Library](../assets/lightburn-basics/lightburn-material-library.webp){ loading=lazy }
+
+*The Material Library window: save the winning settings with Create new from layer.*
+
 The full method is in [finding your settings](../materials/starter-settings.md).
 
 ## Layers worth understanding early
@@ -139,6 +163,10 @@ LightBurn has four layer modes:
 | Fill | Engraves filled shapes / text |
 | Offset Fill | Fills by following the outline inward — situational, learn after Line and Fill |
 | Image | Photos and greyscale bitmaps |
+
+![The LightBurn Cut Settings Editor for layer 00 with labels on the Output switch, the Speed and Max Power fields, the open Mode dropdown listing Line, Fill, and Offset Fill, and the OK button](../assets/lightburn-basics/lightburn-cut-settings-editor.webp){ loading=lazy }
+
+*The Cut Settings Editor (double-click a layer to open it), with the Mode dropdown open.*
 
 Name layers by process (`engrave`, `score`, `cut`) so files stay maintainable when you add operations.
 
