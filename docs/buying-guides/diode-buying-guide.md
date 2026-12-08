@@ -13,7 +13,7 @@ Diode lasers are the cheapest way into laser engraving, and a good one can cut t
 **Course:** [Any of these machines runs in LightBurn — Master LightBurn ($249) is how you get good with it.](https://course.beardedbuildsco.com/master-lightburn?utm_source=wiki&utm_medium=cta&utm_campaign=diode-buying-guide)
 </div>
 
-**Prices checked Nov 18, 2026** from the maker's store and Amazon. Diode prices move weekly (sales, coupons, bundles), so treat every price here as a snapshot and click through for today's number.
+**Prices checked Nov 18, 2026** from the maker's store and Amazon. The Twotrees TTS-10 Pro and Atomstack A40 Pro V2 maker prices were rechecked Dec 8, 2026. Diode prices move weekly (sales, coupons, bundles), so treat every price here as a snapshot and click through for today's number.
 
 ## Jump to {#jump}
 
@@ -28,11 +28,11 @@ Diode lasers are the cheapest way into laser engraving, and a good one can cut t
 
 | If you want… | Look at | Why |
 | --- | --- | --- |
-| The cheapest way to learn LightBurn | [Atomstack A10 Pro V2](#atomstack-a10-pro-v2) or [Twotrees TTS-10 Pro](#twotrees-tts-10-pro) | Open-frame 10 W machines near $230 that run in LightBurn |
+| The cheapest way to learn LightBurn | [Atomstack A10 Pro V2](#atomstack-a10-pro-v2) or [Twotrees TTS-10 Pro](#twotrees-tts-10-pro) | Open-frame 10 W machines (A10 near $230, TTS-10 about $267) that run in LightBurn |
 | More cutting power under $400 | [Atomstack A20 Pro V2](#atomstack-a20-pro-v2) | 20 W for about $390 |
 | A small, enclosed, beginner-friendly machine | [Creality Falcon A1C](#creality-falcon-a1c) | Enclosed, camera, auto focus, but only a 150 × 150 mm bed |
 | An enclosed machine with a real work area | [Creality Falcon A1](#creality-falcon-a1) or [Sculpfun E1](#sculpfun-e1) | Enclosed, camera, air assist, bigger beds |
-| Maximum cutting power per dollar | [Atomstack A40 Pro V2](#atomstack-a40-pro-v2) | 48 W open frame for about $740 |
+| Maximum cutting power per dollar | [Atomstack A40 Pro V2](#atomstack-a40-pro-v2) | 48 W open frame for about $839 |
 | Enclosed, 22 W, autofocus, camera | [Creality Falcon2 Pro S](#creality-falcon2-pro-s) | Everything in one cabinet, about $900 |
 | Best polish, and you don't need LightBurn | [xTool M2](#xtool-m2) | xTool Studio only. It is **not** LightBurn compatible |
 | Diode **plus** a metal-marking laser in one galvo machine | [xTool F2](#xtool-f2) / [F1 Ultra](#xtool-f1-ultra) | Small field, but LightBurn 2.2 supports them |
@@ -68,7 +68,7 @@ Starter machines for learning LightBurn, gifts, and small sales. All five below 
 | Laser | Price (Nov 18, 2026) | Optical output | Work area | Air assist | Enclosure | Camera / autofocus | LightBurn |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [Atomstack A10 Pro V2](#atomstack-a10-pro-v2) | $229.99 Amazon · $229 maker | 10 W | 410 × 380 mm | Optional add-on | Open frame | No / manual focus | Yes |
-| [Twotrees TTS-10 Pro](#twotrees-tts-10-pro) | $230.99 Amazon | 10 W | 300 × 300 mm | Optional add-on | Open frame | No / manual focus | Yes |
+| [Twotrees TTS-10 Pro](#twotrees-tts-10-pro) | $266.66 maker | 10 W | 300 × 300 mm | Optional add-on | Open frame | No / manual focus | Yes |
 | [Sculpfun S9 Pro](#sculpfun-s9-pro) | $259.00 Amazon · $249.99 maker | 10 W | 400 × 410 mm | Optional add-on | Open frame | No / manual focus | Yes |
 | [Atomstack A20 Pro V2](#atomstack-a20-pro-v2) | $389.99 Amazon · $369 maker | 20 W | 400 × 365 mm | Optional add-on | Open frame | No / manual focus | Yes |
 | [Creality Falcon A1C](#creality-falcon-a1c) | $399.00 Amazon | 10 W | 150 × 150 mm | Not listed | Enclosed, Class 1 | Camera (grey version) / auto focus | Yes |
@@ -96,7 +96,7 @@ Starter machines for learning LightBurn, gifts, and small sales. All five below 
 
 *Image: Twotrees*
 
-**$230.99 on Amazon** (prices checked Nov 18, 2026)
+**$266.66 at Twotrees** (prices checked Dec 8, 2026)
 
 - **Laser:** 10 W optical output, about 450 nm diode, 0.08 mm spot
 - **Work area:** 300 × 300 mm
@@ -170,7 +170,7 @@ This is where enclosures, cameras, air assist in the box, and 20 W+ beams show u
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [Creality Falcon A1](#creality-falcon-a1) | $549.00 Amazon | 10 W | 381 × 305 mm | Included | Enclosed, Class 1 | Camera / no autofocus listed | Yes |
 | [Sculpfun E1](#sculpfun-e1) | $599.00 Amazon · $499 maker | 12 W | 400 × 320 mm | Air pump included | Enclosed, Class 1 | Camera / manual focus | Yes |
-| [Atomstack A40 Pro V2](#atomstack-a40-pro-v2) | $739.99 Amazon · $769 maker | 48 W / 24 W switchable (maker rating) | 385 × 400 mm | Included (F60 kit) | Open frame | No camera / auto focus | Yes (as GRBL) |
+| [Atomstack A40 Pro V2](#atomstack-a40-pro-v2) | $839 maker | 48 W / 24 W switchable (maker rating) | 385 × 400 mm | Included (F60 kit) | Open frame | No camera / auto focus | Yes (as GRBL) |
 | [Sculpfun E1 Pro](#sculpfun-e1-pro) | $799.00 Amazon · $799 maker | 21 W | 400 × 320 mm | Air pump included | Enclosed, Class 1 | Camera / manual focus | Yes |
 | [Ortur Laser Master 3 (20 W)](#ortur-laser-master-3) | $829 maker | 20 W | 400 × 380 mm | Air pump included | Open frame | Not listed | Yes |
 | [Creality Falcon2 Pro S 22W](#creality-falcon2-pro-s) | $899 maker (kits $949–$999) — **sold out** | 22 W | 13.98 × 15.35 in (see note) | Integrated | Enclosed, Class 1 | Camera / one-click autofocus | Yes |
@@ -215,7 +215,7 @@ This is where enclosures, cameras, air assist in the box, and 20 W+ beams show u
 
 *Image: Atomstack*
 
-**$739.99 on Amazon** (maker price $769 with the F60 air-assist kit; prices checked Nov 18, 2026)
+**$839 at Atomstack** (with the F60 air-assist kit; prices checked Dec 8, 2026)
 
 - **Laser:** switchable 48 W / 24 W diode head (Atomstack's rating, not independently measured), 0.08 × 0.10 mm spot
 - **Work area:** 385 × 400 mm, expandable to 385 × 850 mm with an extension kit
