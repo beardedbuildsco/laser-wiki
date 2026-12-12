@@ -13,7 +13,7 @@ Diode lasers are the cheapest way into laser engraving, and a good one can cut t
 **Course:** [Any of these machines runs in LightBurn — Master LightBurn ($249) is how you get good with it.](https://course.beardedbuildsco.com/master-lightburn?utm_source=wiki&utm_medium=cta&utm_campaign=diode-buying-guide)
 </div>
 
-**Prices checked Nov 18, 2026** from the maker's store and Amazon. The Twotrees TTS-10 Pro and Atomstack A40 Pro V2 maker prices were rechecked Dec 8, 2026. Diode prices move weekly (sales, coupons, bundles), so treat every price here as a snapshot and click through for today's number.
+**Prices checked Nov 18, 2026** from the maker's store and Amazon. The Twotrees TTS-10 Pro and Atomstack A40 Pro V2 maker prices were rechecked Dec 8, 2026. The refurbished xTool S1 was rechecked Dec 12, 2026 and is sold out, so that buy link now goes to the in-stock [xTool M2](#xtool-m2). Diode prices move weekly (sales, coupons, bundles), so treat every price here as a snapshot and click through for today's number.
 
 ## Jump to {#jump}
 
@@ -21,7 +21,7 @@ Diode lasers are the cheapest way into laser engraving, and a good one can cut t
 - [How to choose](#how-to-choose) — power vs optical output, work area, air assist, enclosure and safety, LightBurn
 - **[Tier 1: Budget, about $400 or less](#budget)** — [Atomstack A10 Pro V2](#atomstack-a10-pro-v2) · [Atomstack A20 Pro V2](#atomstack-a20-pro-v2) · [Sculpfun S9 Pro](#sculpfun-s9-pro) · [Twotrees TTS-10 Pro](#twotrees-tts-10-pro) · [Creality Falcon A1C](#creality-falcon-a1c)
 - **[Tier 2: Mid-range, up to about $1,000](#mid-range)** — [Creality Falcon A1](#creality-falcon-a1) · [Sculpfun E1](#sculpfun-e1) · [Atomstack A40 Pro V2](#atomstack-a40-pro-v2) · [Sculpfun E1 Pro](#sculpfun-e1-pro) · [Ortur Laser Master 3](#ortur-laser-master-3) · [Creality Falcon2 Pro S](#creality-falcon2-pro-s)
-- **[Tier 3: Notable xTool diode lasers](#xtool)** — [M2](#xtool-m2) · [F2](#xtool-f2) · [S1](#xtool-s1) · [F1 Ultra](#xtool-f1-ultra) · [F2 Ultra](#xtool-f2-ultra)
+- **[Tier 3: Notable xTool diode lasers](#xtool)** — [M2](#xtool-m2) · [F2](#xtool-f2) · [S1 (sold out)](#xtool-s1) · [F1 Ultra](#xtool-f1-ultra) · [F2 Ultra](#xtool-f2-ultra)
 - [Before you buy](#before-you-buy)
 
 ## Quick picks {#quick-picks}
@@ -54,7 +54,7 @@ Diode lasers are the cheapest way into laser engraving, and a good one can cut t
 **LightBurn.** Most GRBL-based diodes (Atomstack, Sculpfun, Twotrees, Ortur, Creality Falcon) run in LightBurn. Check these before buying:
 
 - **xTool M2 is not compatible with LightBurn** (xTool Studio on Windows or macOS only).
-- **Other xTool lasers** (S1, F1/F2 families) work in LightBurn, but **LightBurn does not support xTool's built-in cameras**. As of LightBurn 2.2, the F-series needs updated firmware and LightBurn's *xTool* device type. See LightBurn's [xTool device page](https://docs.lightburnsoftware.com/2.2/Reference/DeviceTypes/xTool/){: rel="noopener" target="_blank" }.
+- **Other xTool lasers** (the F1/F2 families) work in LightBurn, but **LightBurn does not support xTool's built-in cameras**. As of LightBurn 2.2, the F-series needs updated firmware and LightBurn's *xTool* device type. See LightBurn's [xTool device page](https://docs.lightburnsoftware.com/2.2/Reference/DeviceTypes/xTool/){: rel="noopener" target="_blank" }. LightBurn also supports an S1 you already own, over USB, without the cameras. xTool's US store no longer sells the S1.
 - **Maker cameras and AI features** (Creality, Sculpfun, Atomstack) live in the maker's own software. In LightBurn you position by eye, a jig, or a camera you set up yourself.
 
 New to LightBurn? [LightBurn basics](../lightburn/lightburn-basics.md) is the free primer; the course is the full workflow.
@@ -279,7 +279,7 @@ This is where enclosures, cameras, air assist in the box, and 20 W+ beams show u
 
 ## Tier 3: Notable xTool diode lasers {#xtool}
 
-xTool makes the most polished diode machines, with strong cameras, software, and accessories. The catch for LightBurn users: **xTool's M2 does not work with LightBurn**, and **LightBurn can't use xTool's built-in cameras on any model**. Prices below are from xtool.com on Nov 18, 2026.
+xTool makes the most polished diode machines, with strong cameras, software, and accessories. The catch for LightBurn users: **xTool's M2 does not work with LightBurn**, and **LightBurn can't use xTool's built-in cameras on any model**. Prices below are from xtool.com on Nov 18, 2026. The M2 standalone prices were the same on Dec 12, 2026, and every M2 variant was in stock. The S1 row was rechecked that day and is sold out.
 
 !!! warning "xTool affiliate links pending"
     xTool links on this page are Bearded Builds affiliate links. Buying through them supports the wiki at no extra cost to you.
@@ -288,7 +288,7 @@ xTool makes the most polished diode machines, with strong cameras, software, and
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [xTool M2](#xtool-m2) | $499 (10 W) · $899 (20 W) · $1,299 (40 W) | 10 / 20 / 40 W | 426 × 320 mm (40 W: 426 × 312 mm) | Built-in pump | Enclosed, Class 1 | Dual cameras / auto focus | **No** |
 | [xTool F2](#xtool-f2) | $1,299 | 15 W diode + 5 W IR | 115 × 115 mm | Not listed | Enclosed, eye-safe | 50 MP camera / autofocus | Yes (2.2, no cameras) |
-| [xTool S1](#xtool-s1) | Refurbished only: $799 (20 W) · $1,199 (40 W) in stock; 10 W $639 sold out | 10 / 20 / 40 W | 498 × 319 mm | Optional Smart Air Assist | Enclosed, Class 1 | Dual cameras / auto focus | Yes (USB) |
+| [xTool S1](#xtool-s1) | Sold out Dec 12, 2026 (0 of 5 refurbished variants). In-stock enclosed replacement: [M2](#xtool-m2), $499 (10 W) · $899 (20 W) · $1,299 (40 W) | 10 / 20 / 40 W | 498 × 319 mm | Optional Smart Air Assist | Enclosed, Class 1 | Dual cameras / auto focus | Yes (USB) |
 | [xTool F1 Ultra](#xtool-f1-ultra) | $2,549 (list $2,999) | 20 W diode + 20 W fiber | 220 × 220 mm | Not listed | Enclosed, safety cover | 16 MP camera / autofocus | Yes (2.2, no cameras) |
 | [xTool F2 Ultra](#xtool-f2-ultra) | $5,299 dual (60 W MOPA + 40 W diode) | 40 W diode + 60 W MOPA fiber | 220 × 220 mm | Not listed | Enclosed, safety cover | Dual 48 MP cameras / autofocus | Yes (2.2+, no cameras) |
 
@@ -329,20 +329,13 @@ xTool makes the most polished diode machines, with strong cameras, software, and
 
 ### xTool S1 {#xtool-s1}
 
-[![xTool S1 diode laser](../assets/diode-guide/xtool-s1.webp){ .bb-product-img loading=lazy width="360" }](https://www.xtool.com/products/refurbished-xtool-s1-enclosed-diode-laser-cutter?ref=BEARDEDBUILDS){: rel="nofollow sponsored" target="_blank" }
+**Sold out on xtool.com as of Dec 12, 2026.** The refurbished listing had 0 of 5 variants available: 10 W Black Basic $639, 20 W Black Basic $799, 20 W Pure White $799, 40 W Black Basic $1,199, and 40 W Purifier $1,599 (prices checked Dec 12, 2026). The US store does not sell a new S1.
 
-*Image: xTool*
+The in-stock enclosed xTool diode in this slot is the [xTool M2](#xtool-m2). Standalone prices that day were **$499 (10 W), $899 (20 W), and $1,299 (40 W)**, and all 15 M2 variants were in stock. It is an enclosed Class 1 diode with a 426 × 320 mm bed (426 × 312 mm on the 40 W), a built-in air pump, and dual cameras with auto focus. Software is xTool Studio on Windows or macOS. It is **not LightBurn compatible**.
 
-**Sold refurbished only on xtool.com.** $799 (20 W) and $1,199 (40 W) were in stock; the 10 W is $639 but was sold out. 6-month warranty, US only (prices checked Nov 21, 2026).
+If you already own an S1, LightBurn still runs it over USB and does not use the cameras. The S1 bed is 498 × 319 mm, with optional Smart Air Assist and a pass-through for long pieces.
 
-- **Laser:** 10, 20, or 40 W blue diode (the 40 W has a 0.08 × 0.10 mm spot). An optional 2 W 1064 nm IR module exists.
-- **Work area:** 498 × 319 mm (19.6 × 12.5 in), with pass-through for long pieces
-- **Features:** enclosed Class 1, dual cameras, one-click auto focus, flame detection, emergency stop and lid-open stop, optional Smart Air Assist
-- **Software:** xTool Creative Space and **LightBurn** over USB (LightBurn lists the S1 as supported, but not the cameras)
-- **Good for:** an enclosed, LightBurn-friendly diode with a big bed
-- **Watch out:** new S1s are no longer sold on xtool.com. If you want a new enclosed xTool diode, the [xTool M2](https://www.xtool.com/products/xtool-m2-color-craft-laser-cutter-engraver?ref=BEARDEDBUILDS){: rel="nofollow sponsored" target="_blank" } is $499 (10 W), $899 (20 W), or $1,299 (40 W), but it is **not LightBurn compatible** and runs only on xTool Studio.
-
-**Where to buy:** [Buy a refurbished xTool S1 at xtool.com](https://www.xtool.com/products/refurbished-xtool-s1-enclosed-diode-laser-cutter?ref=BEARDEDBUILDS){: rel="nofollow sponsored" target="_blank" }
+**Where to buy:** [Buy the xTool M2 at xtool.com](https://www.xtool.com/products/xtool-m2-color-craft-laser-cutter-engraver?ref=BEARDEDBUILDS){: rel="nofollow sponsored" target="_blank" }
 
 ### xTool F1 Ultra {#xtool-f1-ultra}
 
@@ -379,7 +372,7 @@ xTool makes the most polished diode machines, with strong cameras, software, and
 **Where to buy:** [Buy the xTool F2 Ultra at xtool.com](https://www.xtool.com/products/xtool-f2-ultra-60w-mopa-40w-diode-dual-laser-engraver?ref=BEARDEDBUILDS){: rel="nofollow sponsored" target="_blank" }
 
 !!! note "Older xTool models"
-    xTool's D1 Pro, M1 Ultra, and the original F1 are no longer sold as new units on xtool.com's US store as of Nov 18, 2026. The original F1 shows up only as a refurbished unit. LightBurn still supports the D1 Pro and the F1. If you find one used, check firmware and compatibility first.
+    xTool's D1 Pro, M1 Ultra, and the original F1 are no longer sold as new units on xtool.com's US store as of Nov 18, 2026. The original F1 shows up only as a refurbished unit. The S1 is no longer sold new either, and its refurbished listing was sold out on Dec 12, 2026. The enclosed diode to buy is the [M2](#xtool-m2). LightBurn still supports the D1 Pro, the F1, and an S1 you already own. If you find one used, check firmware and compatibility first.
 
 ## Before you buy {#before-you-buy}
 
@@ -388,7 +381,7 @@ xTool makes the most polished diode machines, with strong cameras, software, and
 3. **Budget the extras.** Air assist, honeycomb, exhaust, a fire extinguisher, rotary, and test materials add up. Our [laser buying guide](laser-buying-guide.md) and [gear we use](gear-we-use.md) cover them.
 4. **Focus and alignment.** See [focus and alignment](../machines/focus-and-alignment.md) for dialing in the beam.
 5. **Know the diode's limits.** If clear acrylic or bare metal is your main work, look at CO₂ or fiber. See [laser types](../machines/laser-types.md).
-6. **Check the price again.** These are Nov 18, 2026 snapshots.
+6. **Check the price again.** These are Nov 18, 2026 snapshots, except the Dec 8 maker-price rechecks and the Dec 12, 2026 S1 stock check called out above.
 
 ## Related reading
 
