@@ -1,0 +1,943 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Settings from 1laser.com, compiled by Bearded Builds. Official OneLaser material settings from https://www.1laser.com/pages/laser-cutter-engraving-settings-for-different-materials. Starting points only; test on scrap first. -->
+<LightBurnLibrary DisplayName="OneLaser 100W CO2 (Bearded Builds)">
+    <Material name="Birch Ply">
+        <Entry Thickness="-1.0000" Desc="Engrave - 300 DPI - Air low" NoThickTitle="Engrave">
+            <CutSetting type="Scan">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Birch Ply/Engrave/Engrave - 300 DPI - Air low"/>
+                <minPower Value="10"/>
+                <maxPower Value="15"/>
+                <maxPower2 Value="20"/>
+                <speed Value="500"/>
+                <numPasses Value="1"/>
+                <interval Value="0.084667"/>
+                <runBlower Value="1"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="3.0000" Desc="Cut - 2.0in lens - Air high">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Birch Ply/3.0000/Cut - 2.0in lens - Air high"/>
+                <minPower Value="10"/>
+                <maxPower Value="90"/>
+                <maxPower2 Value="20"/>
+                <speed Value="52"/>
+                <numPasses Value="1"/>
+                <runBlower Value="1"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="6.0000" Desc="Cut - 2.0in lens - Air high">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Birch Ply/6.0000/Cut - 2.0in lens - Air high"/>
+                <minPower Value="10"/>
+                <maxPower Value="90"/>
+                <maxPower2 Value="20"/>
+                <speed Value="20"/>
+                <numPasses Value="1"/>
+                <runBlower Value="1"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="10.0000" Desc="Cut - 2.0in lens - Air high">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Birch Ply/10.0000/Cut - 2.0in lens - Air high"/>
+                <minPower Value="10"/>
+                <maxPower Value="90"/>
+                <maxPower2 Value="20"/>
+                <speed Value="13"/>
+                <numPasses Value="1"/>
+                <runBlower Value="1"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="15.0000" Desc="Cut - 4.0in lens - Air high">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Birch Ply/15.0000/Cut - 4.0in lens - Air high"/>
+                <minPower Value="10"/>
+                <maxPower Value="90"/>
+                <maxPower2 Value="20"/>
+                <speed Value="2"/>
+                <numPasses Value="1"/>
+                <runBlower Value="1"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="18.0000" Desc="Cut - 4.0in lens - Air high">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Birch Ply/18.0000/Cut - 4.0in lens - Air high"/>
+                <minPower Value="10"/>
+                <maxPower Value="90"/>
+                <maxPower2 Value="20"/>
+                <speed Value="1"/>
+                <numPasses Value="1"/>
+                <runBlower Value="1"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+    </Material>
+    <Material name="Cherry Wood">
+        <Entry Thickness="-1.0000" Desc="Engrave - 300 DPI - Air low" NoThickTitle="Engrave">
+            <CutSetting type="Scan">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Cherry Wood/Engrave/Engrave - 300 DPI - Air low"/>
+                <minPower Value="10"/>
+                <maxPower Value="25"/>
+                <maxPower2 Value="20"/>
+                <speed Value="500"/>
+                <numPasses Value="1"/>
+                <interval Value="0.084667"/>
+                <runBlower Value="1"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="3.0000" Desc="Cut - 2.0in lens - Air high">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Cherry Wood/3.0000/Cut - 2.0in lens - Air high"/>
+                <minPower Value="10"/>
+                <maxPower Value="90"/>
+                <maxPower2 Value="20"/>
+                <speed Value="80"/>
+                <numPasses Value="1"/>
+                <runBlower Value="1"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="8.0000" Desc="Cut - 2.0in lens - Air high">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Cherry Wood/8.0000/Cut - 2.0in lens - Air high"/>
+                <minPower Value="10"/>
+                <maxPower Value="90"/>
+                <maxPower2 Value="20"/>
+                <speed Value="13"/>
+                <numPasses Value="1"/>
+                <runBlower Value="1"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="11.0000" Desc="Cut - 4.0in lens - Air high">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Cherry Wood/11.0000/Cut - 4.0in lens - Air high"/>
+                <minPower Value="10"/>
+                <maxPower Value="90"/>
+                <maxPower2 Value="20"/>
+                <speed Value="10"/>
+                <numPasses Value="1"/>
+                <runBlower Value="1"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="15.0000" Desc="Cut - 4.0in lens - Air high">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Cherry Wood/15.0000/Cut - 4.0in lens - Air high"/>
+                <minPower Value="8"/>
+                <maxPower Value="90"/>
+                <maxPower2 Value="20"/>
+                <speed Value="6"/>
+                <numPasses Value="1"/>
+                <runBlower Value="1"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="20.0000" Desc="Cut - 4.0in lens - Air high">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Cherry Wood/20.0000/Cut - 4.0in lens - Air high"/>
+                <minPower Value="10"/>
+                <maxPower Value="90"/>
+                <maxPower2 Value="20"/>
+                <speed Value="3"/>
+                <numPasses Value="1"/>
+                <runBlower Value="1"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+    </Material>
+    <Material name="MDF">
+        <Entry Thickness="-1.0000" Desc="Engrave - 300 DPI - Air low" NoThickTitle="Engrave">
+            <CutSetting type="Scan">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="MDF/Engrave/Engrave - 300 DPI - Air low"/>
+                <minPower Value="10"/>
+                <maxPower Value="20"/>
+                <maxPower2 Value="20"/>
+                <speed Value="500"/>
+                <numPasses Value="1"/>
+                <interval Value="0.084667"/>
+                <runBlower Value="1"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="3.0000" Desc="Cut - 2.0in lens - Air high">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="MDF/3.0000/Cut - 2.0in lens - Air high"/>
+                <minPower Value="10"/>
+                <maxPower Value="90"/>
+                <maxPower2 Value="20"/>
+                <speed Value="40"/>
+                <numPasses Value="1"/>
+                <runBlower Value="1"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="10.0000" Desc="Cut - 2.0in lens - Air high">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="MDF/10.0000/Cut - 2.0in lens - Air high"/>
+                <minPower Value="10"/>
+                <maxPower Value="90"/>
+                <maxPower2 Value="20"/>
+                <speed Value="10"/>
+                <numPasses Value="1"/>
+                <runBlower Value="1"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="15.0000" Desc="Cut - 4.0in lens - Air high">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="MDF/15.0000/Cut - 4.0in lens - Air high"/>
+                <minPower Value="10"/>
+                <maxPower Value="90"/>
+                <maxPower2 Value="20"/>
+                <speed Value="3"/>
+                <numPasses Value="1"/>
+                <runBlower Value="1"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+    </Material>
+    <Material name="Acrylic">
+        <Entry Thickness="-1.0000" Desc="Engrave - 300 DPI - Air low" NoThickTitle="Engrave">
+            <CutSetting type="Scan">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Acrylic/Engrave/Engrave - 300 DPI - Air low"/>
+                <minPower Value="10"/>
+                <maxPower Value="20"/>
+                <maxPower2 Value="20"/>
+                <speed Value="500"/>
+                <numPasses Value="1"/>
+                <interval Value="0.084667"/>
+                <runBlower Value="1"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="3.0000" Desc="Cut - 2.0in lens - Air high">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Acrylic/3.0000/Cut - 2.0in lens - Air high"/>
+                <minPower Value="10"/>
+                <maxPower Value="90"/>
+                <maxPower2 Value="20"/>
+                <speed Value="55"/>
+                <numPasses Value="1"/>
+                <runBlower Value="1"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="5.0000" Desc="Cut - 2.0in lens - Air high">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Acrylic/5.0000/Cut - 2.0in lens - Air high"/>
+                <minPower Value="10"/>
+                <maxPower Value="90"/>
+                <maxPower2 Value="20"/>
+                <speed Value="25"/>
+                <numPasses Value="1"/>
+                <runBlower Value="1"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="10.0000" Desc="Cut - 2.0in lens - Air high">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Acrylic/10.0000/Cut - 2.0in lens - Air high"/>
+                <minPower Value="10"/>
+                <maxPower Value="90"/>
+                <maxPower2 Value="20"/>
+                <speed Value="6"/>
+                <numPasses Value="1"/>
+                <runBlower Value="1"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="15.0000" Desc="Cut - 4.0in lens - Air high">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Acrylic/15.0000/Cut - 4.0in lens - Air high"/>
+                <minPower Value="10"/>
+                <maxPower Value="90"/>
+                <maxPower2 Value="20"/>
+                <speed Value="2"/>
+                <numPasses Value="1"/>
+                <runBlower Value="1"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="20.0000" Desc="Cut - 4.0in lens - Air high">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Acrylic/20.0000/Cut - 4.0in lens - Air high"/>
+                <minPower Value="10"/>
+                <maxPower Value="90"/>
+                <maxPower2 Value="20"/>
+                <speed Value="1"/>
+                <numPasses Value="1"/>
+                <runBlower Value="1"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+    </Material>
+    <Material name="EVA Foam">
+        <Entry Thickness="-1.0000" Desc="Engrave - 300 DPI - Air low" NoThickTitle="Engrave">
+            <CutSetting type="Scan">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="EVA Foam/Engrave/Engrave - 300 DPI - Air low"/>
+                <minPower Value="8"/>
+                <maxPower Value="8"/>
+                <maxPower2 Value="20"/>
+                <speed Value="500"/>
+                <numPasses Value="1"/>
+                <interval Value="0.084667"/>
+                <runBlower Value="1"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="10.0000" Desc="Cut - 2.0in lens - Air high">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="EVA Foam/10.0000/Cut - 2.0in lens - Air high"/>
+                <minPower Value="10"/>
+                <maxPower Value="90"/>
+                <maxPower2 Value="20"/>
+                <speed Value="65"/>
+                <numPasses Value="1"/>
+                <runBlower Value="1"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="20.0000" Desc="Cut - 4.0in lens - Air high">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="EVA Foam/20.0000/Cut - 4.0in lens - Air high"/>
+                <minPower Value="10"/>
+                <maxPower Value="90"/>
+                <maxPower2 Value="20"/>
+                <speed Value="33"/>
+                <numPasses Value="1"/>
+                <runBlower Value="1"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="30.0000" Desc="Cut - 4.0in lens - Air high">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="EVA Foam/30.0000/Cut - 4.0in lens - Air high"/>
+                <minPower Value="10"/>
+                <maxPower Value="90"/>
+                <maxPower2 Value="20"/>
+                <speed Value="13"/>
+                <numPasses Value="1"/>
+                <runBlower Value="1"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+    </Material>
+    <Material name="Cork">
+        <Entry Thickness="-1.0000" Desc="Engrave - 300 DPI - Air low" NoThickTitle="Engrave">
+            <CutSetting type="Scan">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Cork/Engrave/Engrave - 300 DPI - Air low"/>
+                <minPower Value="8"/>
+                <maxPower Value="13"/>
+                <maxPower2 Value="20"/>
+                <speed Value="500"/>
+                <numPasses Value="1"/>
+                <interval Value="0.084667"/>
+                <runBlower Value="1"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="3.0000" Desc="Cut - 2.0in lens - Air high">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Cork/3.0000/Cut - 2.0in lens - Air high"/>
+                <minPower Value="10"/>
+                <maxPower Value="90"/>
+                <maxPower2 Value="20"/>
+                <speed Value="225"/>
+                <numPasses Value="1"/>
+                <runBlower Value="1"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+    </Material>
+    <Material name="Bamboo">
+        <Entry Thickness="-1.0000" Desc="Engrave - 300 DPI - Air low" NoThickTitle="Engrave">
+            <CutSetting type="Scan">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Bamboo/Engrave/Engrave - 300 DPI - Air low"/>
+                <minPower Value="10"/>
+                <maxPower Value="25"/>
+                <maxPower2 Value="20"/>
+                <speed Value="500"/>
+                <numPasses Value="1"/>
+                <interval Value="0.084667"/>
+                <runBlower Value="1"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="5.0000" Desc="Cut - 2.0in lens - Air high">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Bamboo/5.0000/Cut - 2.0in lens - Air high"/>
+                <minPower Value="10"/>
+                <maxPower Value="90"/>
+                <maxPower2 Value="20"/>
+                <speed Value="21"/>
+                <numPasses Value="1"/>
+                <runBlower Value="1"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+    </Material>
+    <Material name="Cotton Fabric">
+        <Entry Thickness="-1.0000" Desc="Engrave - 300 DPI - Air low" NoThickTitle="Engrave">
+            <CutSetting type="Scan">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Cotton Fabric/Engrave/Engrave - 300 DPI - Air low"/>
+                <minPower Value="10"/>
+                <maxPower Value="20"/>
+                <maxPower2 Value="20"/>
+                <speed Value="500"/>
+                <numPasses Value="1"/>
+                <interval Value="0.084667"/>
+                <runBlower Value="1"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="1.0000" Desc="Cut - 2.0in lens - Air high">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Cotton Fabric/1.0000/Cut - 2.0in lens - Air high"/>
+                <minPower Value="10"/>
+                <maxPower Value="90"/>
+                <maxPower2 Value="20"/>
+                <speed Value="300"/>
+                <numPasses Value="1"/>
+                <runBlower Value="1"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="3.0000" Desc="Cut - 2.0in lens - Air high">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Cotton Fabric/3.0000/Cut - 2.0in lens - Air high"/>
+                <minPower Value="10"/>
+                <maxPower Value="90"/>
+                <maxPower2 Value="20"/>
+                <speed Value="300"/>
+                <numPasses Value="1"/>
+                <runBlower Value="1"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+    </Material>
+    <Material name="Cardboard">
+        <Entry Thickness="-1.0000" Desc="Engrave - 300 DPI - Air low" NoThickTitle="Engrave">
+            <CutSetting type="Scan">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Cardboard/Engrave/Engrave - 300 DPI - Air low"/>
+                <minPower Value="10"/>
+                <maxPower Value="20"/>
+                <maxPower2 Value="20"/>
+                <speed Value="500"/>
+                <numPasses Value="1"/>
+                <interval Value="0.084667"/>
+                <runBlower Value="1"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="3.0000" Desc="Cut - 2.0in lens - Air high">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Cardboard/3.0000/Cut - 2.0in lens - Air high"/>
+                <minPower Value="10"/>
+                <maxPower Value="90"/>
+                <maxPower2 Value="20"/>
+                <speed Value="45"/>
+                <numPasses Value="1"/>
+                <runBlower Value="1"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="4.0000" Desc="Cut - 2.0in lens - Air high">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Cardboard/4.0000/Cut - 2.0in lens - Air high"/>
+                <minPower Value="10"/>
+                <maxPower Value="90"/>
+                <maxPower2 Value="20"/>
+                <speed Value="32"/>
+                <numPasses Value="1"/>
+                <runBlower Value="1"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+    </Material>
+    <Material name="Leatherette">
+        <Entry Thickness="-1.0000" Desc="Engrave - 300 DPI - Air low" NoThickTitle="Engrave">
+            <CutSetting type="Scan">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Leatherette/Engrave/Engrave - 300 DPI - Air low"/>
+                <minPower Value="10"/>
+                <maxPower Value="25"/>
+                <maxPower2 Value="20"/>
+                <speed Value="500"/>
+                <numPasses Value="1"/>
+                <interval Value="0.084667"/>
+                <runBlower Value="1"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="1.5000" Desc="Cut - 2.0in lens - Air high">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Leatherette/1.5000/Cut - 2.0in lens - Air high"/>
+                <minPower Value="10"/>
+                <maxPower Value="90"/>
+                <maxPower2 Value="20"/>
+                <speed Value="100"/>
+                <numPasses Value="1"/>
+                <runBlower Value="1"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="3.0000" Desc="Cut - 2.0in lens - Air high">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Leatherette/3.0000/Cut - 2.0in lens - Air high"/>
+                <minPower Value="10"/>
+                <maxPower Value="90"/>
+                <maxPower2 Value="20"/>
+                <speed Value="70"/>
+                <numPasses Value="1"/>
+                <runBlower Value="1"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+    </Material>
+    <Material name="Denim">
+        <Entry Thickness="-1.0000" Desc="Engrave - 300 DPI - Air low" NoThickTitle="Engrave">
+            <CutSetting type="Scan">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Denim/Engrave/Engrave - 300 DPI - Air low"/>
+                <minPower Value="8"/>
+                <maxPower Value="8"/>
+                <maxPower2 Value="20"/>
+                <speed Value="500"/>
+                <numPasses Value="1"/>
+                <interval Value="0.084667"/>
+                <runBlower Value="1"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="1.0000" Desc="Cut - 2.0in lens - Air high">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Denim/1.0000/Cut - 2.0in lens - Air high"/>
+                <minPower Value="10"/>
+                <maxPower Value="90"/>
+                <maxPower2 Value="20"/>
+                <speed Value="300"/>
+                <numPasses Value="1"/>
+                <runBlower Value="1"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+    </Material>
+    <Material name="Rubber">
+        <Entry Thickness="-1.0000" Desc="Stamp Engrave - 400 DPI - Air high" NoThickTitle="Stamp Engrave">
+            <CutSetting type="Scan">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Rubber/Stamp Engrave/Stamp Engrave - 400 DPI - Air high"/>
+                <minPower Value="25"/>
+                <maxPower Value="60"/>
+                <maxPower2 Value="20"/>
+                <speed Value="200"/>
+                <numPasses Value="1"/>
+                <interval Value="0.0635"/>
+                <runBlower Value="1"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="2.3000" Desc="Cut - 2.0in lens - Air high">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Rubber/2.3000/Cut - 2.0in lens - Air high"/>
+                <minPower Value="10"/>
+                <maxPower Value="90"/>
+                <maxPower2 Value="20"/>
+                <speed Value="37"/>
+                <numPasses Value="1"/>
+                <runBlower Value="1"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+    </Material>
+    <Material name="Delrin">
+        <Entry Thickness="-1.0000" Desc="Engrave - 300 DPI - Air low" NoThickTitle="Engrave">
+            <CutSetting type="Scan">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Delrin/Engrave/Engrave - 300 DPI - Air low"/>
+                <minPower Value="10"/>
+                <maxPower Value="30"/>
+                <maxPower2 Value="20"/>
+                <speed Value="500"/>
+                <numPasses Value="1"/>
+                <interval Value="0.084667"/>
+                <runBlower Value="1"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="1.0000" Desc="Cut - 2.0in lens - Air high">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Delrin/1.0000/Cut - 2.0in lens - Air high"/>
+                <minPower Value="10"/>
+                <maxPower Value="90"/>
+                <maxPower2 Value="20"/>
+                <speed Value="140"/>
+                <numPasses Value="1"/>
+                <runBlower Value="1"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="3.0000" Desc="Cut - 2.0in lens - Air high">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Delrin/3.0000/Cut - 2.0in lens - Air high"/>
+                <minPower Value="10"/>
+                <maxPower Value="90"/>
+                <maxPower2 Value="20"/>
+                <speed Value="25"/>
+                <numPasses Value="1"/>
+                <runBlower Value="1"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="5.0000" Desc="Cut - 2.0in lens - Air high">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Delrin/5.0000/Cut - 2.0in lens - Air high"/>
+                <minPower Value="10"/>
+                <maxPower Value="90"/>
+                <maxPower2 Value="20"/>
+                <speed Value="9"/>
+                <numPasses Value="1"/>
+                <runBlower Value="1"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+    </Material>
+    <Material name="Fiberglass">
+        <Entry Thickness="1.0000" Desc="Cut - 2.0in lens - Air high">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Fiberglass/1.0000/Cut - 2.0in lens - Air high"/>
+                <minPower Value="10"/>
+                <maxPower Value="90"/>
+                <maxPower2 Value="20"/>
+                <speed Value="3"/>
+                <numPasses Value="1"/>
+                <runBlower Value="1"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+    </Material>
+    <Material name="Melamine">
+        <Entry Thickness="-1.0000" Desc="Engrave - 300 DPI - Air low" NoThickTitle="Engrave">
+            <CutSetting type="Scan">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Melamine/Engrave/Engrave - 300 DPI - Air low"/>
+                <minPower Value="10"/>
+                <maxPower Value="25"/>
+                <maxPower2 Value="20"/>
+                <speed Value="500"/>
+                <numPasses Value="1"/>
+                <interval Value="0.084667"/>
+                <runBlower Value="1"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="1.0000" Desc="Cut - 2.0in lens - Air high">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Melamine/1.0000/Cut - 2.0in lens - Air high"/>
+                <minPower Value="10"/>
+                <maxPower Value="90"/>
+                <maxPower2 Value="20"/>
+                <speed Value="38"/>
+                <numPasses Value="1"/>
+                <runBlower Value="1"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+    </Material>
+    <Material name="Mother of Pearl">
+        <Entry Thickness="-1.0000" Desc="Engrave - 300 DPI - Air low" NoThickTitle="Engrave">
+            <CutSetting type="Scan">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Mother of Pearl/Engrave/Engrave - 300 DPI - Air low"/>
+                <minPower Value="10"/>
+                <maxPower Value="40"/>
+                <maxPower2 Value="20"/>
+                <speed Value="500"/>
+                <numPasses Value="1"/>
+                <interval Value="0.084667"/>
+                <runBlower Value="1"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="3.0000" Desc="Cut - 2.0in lens - Air high">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Mother of Pearl/3.0000/Cut - 2.0in lens - Air high"/>
+                <minPower Value="10"/>
+                <maxPower Value="90"/>
+                <maxPower2 Value="20"/>
+                <speed Value="113"/>
+                <numPasses Value="1"/>
+                <runBlower Value="1"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+    </Material>
+    <Material name="Paper">
+        <Entry Thickness="-1.0000" Desc="Engrave - 300 DPI - Air low" NoThickTitle="Engrave">
+            <CutSetting type="Scan">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Paper/Engrave/Engrave - 300 DPI - Air low"/>
+                <minPower Value="10"/>
+                <maxPower Value="15"/>
+                <maxPower2 Value="20"/>
+                <speed Value="500"/>
+                <numPasses Value="1"/>
+                <interval Value="0.084667"/>
+                <runBlower Value="1"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="0.6000" Desc="Cut - 2.0in lens - Air high">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Paper/0.6000/Cut - 2.0in lens - Air high"/>
+                <minPower Value="10"/>
+                <maxPower Value="90"/>
+                <maxPower2 Value="20"/>
+                <speed Value="300"/>
+                <numPasses Value="1"/>
+                <runBlower Value="1"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+    </Material>
+    <Material name="Mylar">
+        <Entry Thickness="-1.0000" Desc="Engrave - 300 DPI - Air low" NoThickTitle="Engrave">
+            <CutSetting type="Scan">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Mylar/Engrave/Engrave - 300 DPI - Air low"/>
+                <minPower Value="15"/>
+                <maxPower Value="20"/>
+                <maxPower2 Value="20"/>
+                <speed Value="500"/>
+                <numPasses Value="1"/>
+                <interval Value="0.084667"/>
+                <runBlower Value="1"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="1.5000" Desc="Cut - 2.0in lens - Air high">
+            <CutSetting type="Cut">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Mylar/1.5000/Cut - 2.0in lens - Air high"/>
+                <minPower Value="10"/>
+                <maxPower Value="90"/>
+                <maxPower2 Value="20"/>
+                <speed Value="78"/>
+                <numPasses Value="1"/>
+                <runBlower Value="1"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+    </Material>
+    <Material name="Anodized Aluminum">
+        <Entry Thickness="-1.0000" Desc="Engrave - 300 DPI - Air low" NoThickTitle="Engrave">
+            <CutSetting type="Scan">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Anodized Aluminum/Engrave/Engrave - 300 DPI - Air low"/>
+                <minPower Value="10"/>
+                <maxPower Value="40"/>
+                <maxPower2 Value="20"/>
+                <speed Value="500"/>
+                <numPasses Value="1"/>
+                <interval Value="0.084667"/>
+                <runBlower Value="1"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+    </Material>
+    <Material name="Powdercoated Tumblers">
+        <Entry Thickness="-1.0000" Desc="Engrave - 300 DPI - Air low" NoThickTitle="Engrave">
+            <CutSetting type="Scan">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Powdercoated Tumblers/Engrave/Engrave - 300 DPI - Air low"/>
+                <minPower Value="10"/>
+                <maxPower Value="45"/>
+                <maxPower2 Value="20"/>
+                <speed Value="500"/>
+                <numPasses Value="1"/>
+                <interval Value="0.084667"/>
+                <runBlower Value="1"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+    </Material>
+    <Material name="Ceramic">
+        <Entry Thickness="-1.0000" Desc="Engrave - 300 DPI - Air low" NoThickTitle="Engrave">
+            <CutSetting type="Scan">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Ceramic/Engrave/Engrave - 300 DPI - Air low"/>
+                <minPower Value="10"/>
+                <maxPower Value="50"/>
+                <maxPower2 Value="20"/>
+                <speed Value="500"/>
+                <numPasses Value="1"/>
+                <interval Value="0.084667"/>
+                <runBlower Value="1"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+    </Material>
+    <Material name="Glass">
+        <Entry Thickness="-1.0000" Desc="Engrave - 300 DPI - Air low" NoThickTitle="Engrave">
+            <CutSetting type="Scan">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Glass/Engrave/Engrave - 300 DPI - Air low"/>
+                <minPower Value="10"/>
+                <maxPower Value="70"/>
+                <maxPower2 Value="20"/>
+                <speed Value="500"/>
+                <numPasses Value="1"/>
+                <interval Value="0.084667"/>
+                <runBlower Value="1"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+    </Material>
+    <Material name="Marble">
+        <Entry Thickness="-1.0000" Desc="Engrave - 300 DPI - Air low" NoThickTitle="Engrave">
+            <CutSetting type="Scan">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Marble/Engrave/Engrave - 300 DPI - Air low"/>
+                <minPower Value="10"/>
+                <maxPower Value="40"/>
+                <maxPower2 Value="20"/>
+                <speed Value="500"/>
+                <numPasses Value="1"/>
+                <interval Value="0.084667"/>
+                <runBlower Value="1"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+    </Material>
+    <Material name="Slate">
+        <Entry Thickness="-1.0000" Desc="Engrave - 300 DPI - Air low" NoThickTitle="Engrave">
+            <CutSetting type="Scan">
+                <index Value="0"/>
+                <name Value=""/>
+                <LinkPath Value="Slate/Engrave/Engrave - 300 DPI - Air low"/>
+                <minPower Value="10"/>
+                <maxPower Value="35"/>
+                <maxPower2 Value="20"/>
+                <speed Value="500"/>
+                <numPasses Value="1"/>
+                <interval Value="0.084667"/>
+                <runBlower Value="1"/>
+                <priority Value="0"/>
+            </CutSetting>
+        </Entry>
+    </Material>
+</LightBurnLibrary>

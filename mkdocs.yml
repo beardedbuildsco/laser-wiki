@@ -113,6 +113,7 @@ nav:
       - Engraving slate: materials/engraving-slate.md
   - LightBurn:
       - LightBurn basics: lightburn/lightburn-basics.md
+      - Material libraries: lightburn/material-libraries.md
   - Troubleshooting:
       - Common LightBurn errors: troubleshooting/common-lightburn-errors.md
       - CO2 common problems: troubleshooting/co2-common-problems.md

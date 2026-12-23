@@ -198,6 +198,8 @@ This is OneLaser's recommended rhythm from their [maintenance guide](https://wik
 
 My [acrylic tips video](https://youtu.be/F3Cgcyrk6iM) was shot on the XRF.
 
+LightBurn libraries compiled from those charts: [OneLaser material libraries](../lightburn/material-libraries.md). Use the **38 W RF** file on the XRF and the **55 W** file on the XT.
+
 ## Home setup checklist
 
 1. **Bench:** solid and big enough for 43″ × 29″ and about 130 lb, with room behind for the duct and cord.

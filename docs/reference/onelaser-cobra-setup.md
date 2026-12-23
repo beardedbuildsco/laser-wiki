@@ -180,6 +180,8 @@ OneLaser aligns the Cobra at the factory but recommends checking it **on arrival
 2. Start from OneLaser's [100 W](https://wiki.1laser.com/en/knowledge-base/material-processing/different-materials-parameters/100w) or [130 W](https://wiki.1laser.com/en/knowledge-base/material-processing/different-materials-parameters/130w) parameter pages.
 3. Use the [finding your settings](../materials/starter-settings.md) method to dial it in.
 
+Compiled LightBurn libraries for Cobra glass tubes are on [OneLaser material libraries](../lightburn/material-libraries.md): **80 W, 100 W, 130 W, and 150 W**. OneLaser has not published an official **90 W** sheet for the Cobra 8.
+
 ### 11. Maintenance rhythm
 
 This is from OneLaser's Cobra manual:

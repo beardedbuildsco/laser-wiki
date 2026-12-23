@@ -274,6 +274,8 @@ Also blow out the RF tube cooling fan and exhaust fan, empty the waste hopper, a
 
 Once LightBurn shows **Ready** and the offsets are in, run a small engrave on the RF tube and a cut on the glass tube. Start from the settings OneLaser includes, then dial in with test cards.
 
+Compiled LightBurn libraries are on [OneLaser material libraries](../lightburn/material-libraries.md): **38 W RF** for the Hydra RF tube, and **80 W / 100 W / 130 W / 150 W** for the matching glass tube. OneLaser has not published an official **70 W RF** sheet for Hydra Gen2 Pro.
+
 **Watch:** [Hydra series Part 5 – Connect to LightBurn & Run Your First Project](https://youtu.be/uB9iavKPw44?t=332s) at 5:32 — finding your own scanning offsets, then running the first projects.
 
 ## Home/shop checklist

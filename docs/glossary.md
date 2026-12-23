@@ -85,7 +85,7 @@ Layer mode that follows paths for cuts or scores.
 ## M–R
 
 **Material Library**  
-Saved power/speed/interval presets inside LightBurn.
+Saved power/speed/interval presets inside LightBurn. See [OneLaser material libraries](lightburn/material-libraries.md) for downloadable OneLaser `.clb` starter files.
 
 **MOPA**  
 Fiber laser architecture with more flexible pulse control; useful for some metal color marks and sensitive jobs.
