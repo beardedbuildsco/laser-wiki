@@ -154,6 +154,7 @@ Work top to bottom; do not change five variables at once.
 - [LightBurn basics](../lightburn/lightburn-basics.md)
 - [Focus and alignment](../machines/focus-and-alignment.md)
 - [Finding your settings](../materials/starter-settings.md)
+- [OneLaser LightBurn material libraries](../lightburn/material-libraries.md)
 
 ## Go further
 

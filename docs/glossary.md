@@ -117,7 +117,7 @@ A light vector pass that marks without fully cutting through.
 LightBurn setting controlling how the job is positioned (Absolute, Current Position, User Origin, etc.).
 
 **Test grid**  
-Matrix of small samples varying power/speed to find good settings. See [finding your settings](materials/starter-settings.md).
+Matrix of small samples varying power/speed to find good settings. See [finding your settings](materials/starter-settings.md). OneLaser starter seeds are on [OneLaser material libraries](lightburn/material-libraries.md).
 
 **User Origin**  
 Operator-defined zero, handy for jigs.

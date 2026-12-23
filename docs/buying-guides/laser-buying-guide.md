@@ -161,6 +161,7 @@ We are not your compliance officer — verify regulations for your location.
 - [Laser types](../machines/laser-types.md)
 - [Ventilation and safety](../machines/ventilation-and-safety.md)
 - [LightBurn basics](../lightburn/lightburn-basics.md)
+- [OneLaser LightBurn material libraries](../lightburn/material-libraries.md) — starter `.clb` files if you buy a OneLaser
 
 ## Go further
 
