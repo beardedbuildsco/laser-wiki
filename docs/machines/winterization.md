@@ -53,8 +53,8 @@ Change the water on a schedule. Several makers suggest every two to three months
 
 Makers do not draw the line in the same place:
 
-- OneLaser's [approved antifreeze guide](https://wiki.1laser.com/en/accessories/approved-antifreeze) says to stay with pure distilled or purified water above **5 °C (41 °F)**, and to add an approved antifreeze as winter arrives.
-- OneLaser's [XT water-tank guide](https://wiki.1laser.com/en/x-series/how-to-fill-water-tanks) says to add approved antifreeze when the indoor temperature drops below **10 °C (50 °F)**.
+- OneLaser's [approved antifreeze guide](https://www.1laser.com/blogs/knowledge/approved-antifreeze) says to stay with pure distilled or purified water above **5 °C (41 °F)**, and to add an approved antifreeze as winter arrives.
+- OneLaser's [XT water-tank guide](https://www.1laser.com/blogs/knowledge/how-to-fill-water-tanks) says to add approved antifreeze when the indoor temperature drops below **10 °C (50 °F)**.
 - Trotec wants the *room* at **15–25 °C (59–77 °F)** and recommends heating the shop so it stays in that range. Other makers publish slightly wider room ranges, often **15–27 °C** or **15–35 °C** — check your manual.
 - TEYU's CW-5000 / CW-5200 manual says that if a chiller will be stored with water below **2 °C**, add antifreeze (no more than 30%). For a long shutdown in freezing conditions, drain it and blow the lines out.
 
@@ -255,10 +255,10 @@ Print this section and hang it near the machine.
 
 ## Sources and further reading
 
-- OneLaser Wiki: [Approved antifreeze](https://wiki.1laser.com/en/accessories/approved-antifreeze)
-- OneLaser Wiki: [Laser cooling, temperature, and freeze mitigation](https://wiki.1laser.com/en/x-series/laser-cooling-temperature-freeze-mitigation) (X-Series)
-- OneLaser Wiki: [How to fill water tanks for the XT](https://wiki.1laser.com/en/x-series/how-to-fill-water-tanks) (the 10 °C antifreeze threshold)
-- OneLaser Wiki: [Cobra user's manual](https://wiki.1laser.com/onelaser-cobra/user-manual)
+- OneLaser Wiki: [Approved antifreeze](https://www.1laser.com/blogs/knowledge/approved-antifreeze)
+- OneLaser Wiki: [Laser cooling, temperature, and freeze mitigation](https://www.1laser.com/blogs/knowledge/laser-cooling-temperature-freeze-mitigation) (X-Series)
+- OneLaser Wiki: [How to fill water tanks for the XT](https://www.1laser.com/blogs/knowledge/how-to-fill-water-tanks) (the 10 °C antifreeze threshold)
+- OneLaser Wiki: [Cobra user's manual](https://www.1laser.com/blogs/knowledge/onelaser-cobra-user-manual)
 - OneLaser: [Best antifreeze for laser engraver and cutter](https://www.1laser.com/blogs/topic/antifreeze-for-laser-engraver-cutter?sca_ref=10053141.1zp8EjLd81)
 - Thunder Laser USA: [Approved antifreeze](https://www.thunderlaserusa.com/knowledge/thunder-laser-approved-antifreeze)
 - Thunder Laser USA: [Cooling, temperature, and freeze mitigation](https://www.thunderlaserusa.com/knowledge/thunder-laser-cooling-temperature-freeze-mitigation)
