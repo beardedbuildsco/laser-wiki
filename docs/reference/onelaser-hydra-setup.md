@@ -3,7 +3,7 @@ title: OneLaser Hydra Gen2 Setup Guide
 description: How to set up a OneLaser Hydra (Gen2 Pro or Hybrid), with OneLaser's official steps, my notes from setting up my Hydra 13, and video walkthroughs.
 ---
 
-<!-- DRAFT (not rendered): OneLaser setup reference. Sources: 1laser.com product pages, Hydra Gen 2 User's Manual (PDF, rev. 251126), OneLaser Wiki (wiki.1laser.com), Brandt's Hydra 13 setup series on YouTube. Captured Nov 14, 2026. -->
+<!-- DRAFT (not rendered): OneLaser setup reference. Sources: 1laser.com product pages, Hydra Gen 2 User's Manual (PDF, rev. 251126), OneLaser knowledge base (www.1laser.com/blogs/knowledge), Brandt's Hydra 13 setup series on YouTube. Captured Nov 14, 2026. -->
 
 # OneLaser Hydra Gen2 Setup Guide
 
@@ -64,7 +64,7 @@ The Hydra arrives in a big crate.
 
 **Keys:** the machine ships with **two sets**. One opens the doors and panels. The other is the laser power key.
 
-**Parts list:** OneLaser publishes the [Hydra Gen 2 manual](https://wiki.1laser.com/hydra-gen-2) on its wiki if you want to check the box contents.
+**Parts list:** OneLaser publishes the [Hydra Gen 2 manual](https://www.1laser.com/blogs/knowledge/hydra-gen-2) on its wiki if you want to check the box contents.
 
 **What I found unwrapping mine (Gen1):**
 - Check the crate itself first. Crate damage is your cue to contact OneLaser before you go further.
@@ -109,7 +109,7 @@ The fan and duct come in the box.
 - **OneLaser's guidance:** on flexible duct, put the fan near the machine; on rigid pipe, at the far end.
 - On a short flex run, either way works.
 
-**Fan size:** OneLaser says Hydras need a stronger fan than their X-Series target of ~366 m³/h at 578 Pa ([source](https://wiki.1laser.com/en/x-series/smoke-escaping-exhaust-optimization)). They don't publish an exact Hydra number. My Gen1 Hydra 13 shipped with an 8″ fan and 8″ duct to an 8″ port, so no 6″-to-8″ adapter.
+**Fan size:** OneLaser says Hydras need a stronger fan than their X-Series target of ~366 m³/h at 578 Pa ([source](https://www.1laser.com/blogs/knowledge/smoke-escaping-exhaust-optimization)). They don't publish an exact Hydra number. My Gen1 Hydra 13 shipped with an 8″ fan and 8″ duct to an 8″ port, so no 6″-to-8″ adapter.
 
 **Watch:** [Hydra series Part 3 – How to Set Up a CO2 Laser Chiller, Exhaust & Air Pump](https://youtu.be/or8JsjOrjMM?t=62s) — fan direction and placement at [1:02](https://youtu.be/or8JsjOrjMM?t=62s), clamps at [1:44](https://youtu.be/or8JsjOrjMM?t=104s), plugging into the back at [2:06](https://youtu.be/or8JsjOrjMM?t=126s).
 
@@ -156,7 +156,7 @@ Use the OneLaser chiller or an S&A CW-5000-series unit, per the manual. OneLaser
 - Run it for a while, then top it back up to the green zone.
 - Small bubbles in the tube clear on their own after it circulates.
 
-**Antifreeze:** OneLaser's [approved antifreeze guide](https://wiki.1laser.com/en/accessories/approved-antifreeze) recommends pure distilled water above 5 °C (41 °F) and a **3:7 antifreeze-to-water** mix going into winter. Don't mix brands, and replace it every 2–3 months. Cold shop? See [Winterizing your laser shop](../machines/winterization.md).
+**Antifreeze:** OneLaser's [approved antifreeze guide](https://www.1laser.com/blogs/knowledge/approved-antifreeze) recommends pure distilled water above 5 °C (41 °F) and a **3:7 antifreeze-to-water** mix going into winter. Don't mix brands, and replace it every 2–3 months. Cold shop? See [Winterizing your laser shop](../machines/winterization.md).
 
 **Setting the mode:**
 - **Intelligent mode** is fine in an air-conditioned shop (mid-70s °F or cooler).
@@ -164,7 +164,7 @@ Use the OneLaser chiller or an S&A CW-5000-series unit, per the manual. OneLaser
 - On my chiller: hold **Up + SET** until it shows 0, enter password **08**, change **F3** to constant, then set the temperature in **F0**. I use about **18 °C**.
 - Menus can vary by chiller, so check yours.
 
-**Chiller won't power on?** OneLaser has a [troubleshooting page](https://wiki.1laser.com/en/hydra-series/chiller-not-power-on-ac-contactor-fix) for that, under the heading "Chiller does not power on (AC contactor blue button not engaging)".
+**Chiller won't power on?** OneLaser has a [troubleshooting page](https://www.1laser.com/blogs/knowledge/chiller-not-power-on-ac-contactor-fix) for that, under the heading "Chiller does not power on (AC contactor blue button not engaging)".
 
 **Watch:** [Hydra series Part 3 – How to Set Up a CO2 Laser Chiller, Exhaust & Air Pump](https://youtu.be/or8JsjOrjMM?t=229s) — alarm cable and hoses at [3:49](https://youtu.be/or8JsjOrjMM?t=229s), coolant and filling at [4:10](https://youtu.be/or8JsjOrjMM?t=250s), hookup at [5:26](https://youtu.be/or8JsjOrjMM?t=326s), checking the tube for leaks and bubbles at [8:14](https://youtu.be/or8JsjOrjMM?t=494s), intelligent vs constant mode at [9:18](https://youtu.be/or8JsjOrjMM?t=558s), programming F3/F0 at [10:01](https://youtu.be/or8JsjOrjMM?t=601s).
 
@@ -215,7 +215,7 @@ If they don't stack, see my [alignment principles](https://youtu.be/6GtwjxUpEEs)
 5. Switch LightBurn to **millimeters**, enable **Scanning Offset Adjustment**, and type in the values from the card OneLaser includes, one column per tube.
 6. Back up your machine settings right away.
 
-**Wi-Fi:** this follows OneLaser's [Hydra Wi-Fi guide](https://wiki.1laser.com/en/hydra-series/connect-hydra-to-lightburn-via-wifi).
+**Wi-Fi:** this follows OneLaser's [Hydra Wi-Fi guide](https://www.1laser.com/blogs/knowledge/connect-hydra-to-lightburn-via-wifi).
 1. Inside the bottom-right door, make sure the network module switch is set to **Wi-Fi** (button 1), not LAN.
 2. Join the **"Hydra Hotspot + last five digits of the serial"** network. The default password is 12345678.
 3. Set the laser's IP within **192.168.254.x**. Don't reuse an address already on the network.
@@ -233,7 +233,7 @@ If they don't stack, see my [alignment principles](https://youtu.be/6GtwjxUpEEs)
 
 ### 9. Focus
 
-This follows OneLaser's [focus guide](https://wiki.1laser.com/en/hydra-series/how-to-focus-laser).
+This follows OneLaser's [focus guide](https://www.1laser.com/blogs/knowledge/how-to-focus-laser).
 
 **Autofocus:** it's a touch probe. Pick **Focus → OK** on the screen.
 - **Always have material under the head** when you run it, or the probe can overtravel and damage the head or table.
@@ -247,7 +247,7 @@ This follows OneLaser's [focus guide](https://wiki.1laser.com/en/hydra-series/ho
 
 ### 10. Maintenance rhythm
 
-**Cleaning the optics:** OneLaser's [maintenance guide](https://wiki.1laser.com/en/hydra-series/maintenance-guide) says to use their lens cleaning solution or **anhydrous ethanol**, and **not isopropyl alcohol**, which they say can damage the mirror coatings.
+**Cleaning the optics:** OneLaser's [maintenance guide](https://www.1laser.com/blogs/knowledge/hydra-series-maintenance-guide) says to use their lens cleaning solution or **anhydrous ethanol**, and **not isopropyl alcohol**, which they say can damage the mirror coatings.
 - **Heads up:** in my cleaning video below I used 99 % IPA. Go with OneLaser's recommendation to protect your warranty.
 - Wipe side to side, not in circles.
 - Put the focus lens back **convex side up** (flat side down).
@@ -296,8 +296,8 @@ Once LightBurn shows **Ready** and the offsets are in, run a small engrave on th
 ## Sources
 
 **OneLaser:**
-- [Hydra Series Wiki](https://wiki.1laser.com/en/hydra-series)
-- [Hydra Gen 2 manual (wiki)](https://wiki.1laser.com/hydra-gen-2)
+- [Hydra Series Wiki](https://www.1laser.com/blogs/knowledge/tagged/hydra-series)
+- [Hydra Gen 2 manual (wiki)](https://www.1laser.com/blogs/knowledge/hydra-gen-2)
 - [Hydra Gen 2 User's Manual (PDF)](https://cdn.shopify.com/s/files/1/0747/8748/7778/files/ONELASER_Hydra_Gen_2_Users_Manual-251126.pdf?v=1773987311)
 
 **My videos:** the full Hydra series is listed near the top of this page. Also: [Best laser for your small business](https://youtu.be/HOh6qitWLqI)

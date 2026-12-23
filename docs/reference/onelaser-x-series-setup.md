@@ -3,7 +3,7 @@ title: OneLaser X-Series (XT / XRF) Setup Guide
 description: How I set up a OneLaser XT or XRF desktop CO2 laser, with OneLaser's official steps, my own shop notes, and video walkthroughs.
 ---
 
-<!-- DRAFT (not rendered): OneLaser setup reference. Sources: 1laser.com product pages, 2025 X Series manual (PDF), OneLaser Wiki (wiki.1laser.com), Brandt's YouTube videos. Captured Nov 14, 2026. -->
+<!-- DRAFT (not rendered): OneLaser setup reference. Sources: 1laser.com product pages, 2025 X Series manual (PDF), OneLaser knowledge base (www.1laser.com/blogs/knowledge), Brandt's YouTube videos. Captured Nov 14, 2026. -->
 
 # OneLaser X-Series (XT & XRF) Setup Guide
 
@@ -62,10 +62,10 @@ Both machines are **CO₂ lasers** (10.6 µm) on a gantry. The difference is the
 
 ### 1. Unbox and place it
 
-These steps follow OneLaser's [unboxing guide](https://wiki.1laser.com/en/x-series/unboxing):
+These steps follow OneLaser's [unboxing guide](https://www.1laser.com/blogs/knowledge/unboxing):
 
 1. Cut the straps and lift off the crate top and sides.
-2. Pull the foam and film, and check the tool bag against OneLaser's [included-parts list](https://wiki.1laser.com/en/x-series/tool-bag-included-parts).
+2. Pull the foam and film, and check the tool bag against OneLaser's [included-parts list](https://www.1laser.com/blogs/knowledge/tool-bag-included-parts).
 
 **Plan the move.** My XRF and riser base together weighed 235 lb crated. The machine alone is 120–130 lb, so it's a two-person lift onto a solid bench.
 
@@ -73,7 +73,7 @@ These steps follow OneLaser's [unboxing guide](https://wiki.1laser.com/en/x-seri
 
 ### 2. XT only: fill the cooling tank
 
-OneLaser ships the XT **with the tank drained**. If you power it on dry, you can cause an electrical failure. This follows OneLaser's [water tank guide](https://wiki.1laser.com/en/x-series/how-to-fill-water-tanks):
+OneLaser ships the XT **with the tank drained**. If you power it on dry, you can cause an electrical failure. This follows OneLaser's [water tank guide](https://www.1laser.com/blogs/knowledge/how-to-fill-water-tanks):
 
 1. Remove the back cover and left door with an M2 hex key.
 2. Pour about **790 ml of distilled or purified water** into the tank. Use only distilled or purified water.
@@ -81,9 +81,9 @@ OneLaser ships the XT **with the tank drained**. If you power it on dry, you can
 4. Top off with about **150 ml** more, then cap it and reinstall the covers.
 5. Newer XTs have a water-level sensor that stops the pump from running dry.
 
-**Temperature:** OneLaser wants the coolant at **15–25 °C**, and its [cooling and freeze guide](https://wiki.1laser.com/en/x-series/laser-cooling-temperature-freeze-mitigation) is clear that freeze damage isn't covered by the warranty.
+**Temperature:** OneLaser wants the coolant at **15–25 °C**, and its [cooling and freeze guide](https://www.1laser.com/blogs/knowledge/laser-cooling-temperature-freeze-mitigation) is clear that freeze damage isn't covered by the warranty.
 
-**Antifreeze:** if the room drops below about **10 °C (50 °F)**, use one of OneLaser's [approved antifreezes](https://wiki.1laser.com/en/accessories/approved-antifreeze) at their ratio. The starting point is **3 parts antifreeze to 7 parts water**, which protects to roughly −12 to −15 °C.
+**Antifreeze:** if the room drops below about **10 °C (50 °F)**, use one of OneLaser's [approved antifreezes](https://www.1laser.com/blogs/knowledge/approved-antifreeze) at their ratio. The starting point is **3 parts antifreeze to 7 parts water**, which protects to roughly −12 to −15 °C.
 - Add the water first, then the antifreeze.
 - Change it every 2–3 months.
 - Don't mix brands.
@@ -94,9 +94,9 @@ OneLaser ships the XT **with the tank drained**. If you power it on dry, you can
 
 **Fitting the fan:** remove the plate on the back, connect the fan's 24 V plug, screw the fan onto the port, and attach the duct. On mine it's a straight shot out the back.
 
-**Where to vent:** outside is best. If you can't vent outside, OneLaser shows how to connect their [air purifier](https://wiki.1laser.com/en/x-series/how-to-connect-the-air-purifier).
+**Where to vent:** outside is best. If you can't vent outside, OneLaser shows how to connect their [air purifier](https://www.1laser.com/blogs/knowledge/how-to-connect-the-air-purifier).
 
-**Upgrading the fan:** OneLaser's [exhaust troubleshooting page](https://wiki.1laser.com/en/x-series/smoke-escaping-exhaust-optimization) gives a target spec for X-Series fans:
+**Upgrading the fan:** OneLaser's [exhaust troubleshooting page](https://www.1laser.com/blogs/knowledge/smoke-escaping-exhaust-optimization) gives a target spec for X-Series fans:
 - about **366 m³/h** (≈215 CFM)
 - **578 Pa** static pressure
 - about 3,800 RPM
@@ -117,7 +117,7 @@ The [AC Infinity CLOUDLINE S6](https://www.amazon.com/dp/B07FPFVZTZ?tag=beardedb
 
 ### 5. Connect LightBurn
 
-These settings follow OneLaser's [USB](https://wiki.1laser.com/en/x-series/connect-lightburn-via-usb-cable), [Ethernet](https://wiki.1laser.com/en/x-series/connect-lightburn-via-ethernet) and [Wi-Fi](https://wiki.1laser.com/en/x-series/connect-lightburn-via-wifi) guides.
+These settings follow OneLaser's [USB](https://www.1laser.com/blogs/knowledge/connect-lightburn-via-usb-cable), [Ethernet](https://www.1laser.com/blogs/knowledge/connect-lightburn-via-ethernet) and [Wi-Fi](https://www.1laser.com/blogs/knowledge/connect-lightburn-via-wifi) guides.
 
 **USB:** install the [LightBurn trial](https://lightburnsoftware.com/pages/download-trial) along with its USB driver. Then add a device:
 - choose **Ruida**, then **Serial/USB**
@@ -128,7 +128,7 @@ These settings follow OneLaser's [USB](https://wiki.1laser.com/en/x-series/conne
 1. Give your computer the static IP **192.168.1.30**, subnet 255.255.255.0.
 2. In LightBurn, choose Ruida, then **Ethernet/UDP**, and enter the laser's default IP, **192.168.1.100**.
 
-**Scanning offsets:** your machine ships with scanning-offset values (OneLaser also calls them reverse compensation). Enter them in LightBurn so bidirectional engraving lines up. OneLaser has a [tuning guide](https://wiki.1laser.com/en/x-series/how-to-apply-and-fine-tune-your-scanning-offset-settings) for them.
+**Scanning offsets:** your machine ships with scanning-offset values (OneLaser also calls them reverse compensation). Enter them in LightBurn so bidirectional engraving lines up. OneLaser has a [tuning guide](https://www.1laser.com/blogs/knowledge/how-to-apply-and-fine-tune-your-scanning-offset-settings) for them.
 
 **Back up your machine settings** before you change anything: *Edit → Machine Settings → Save*.
 
@@ -140,7 +140,7 @@ These settings follow OneLaser's [USB](https://wiki.1laser.com/en/x-series/conne
 
 ### 6. Check alignment (don't just start turning knobs)
 
-OneLaser aligns these at the factory. Their [light-path guide](https://wiki.1laser.com/en/x-series/how-to-adjust-laser-light-path) warns that once you loosen a mirror knob, getting it back can take **four hours or more**. So check first.
+OneLaser aligns these at the factory. Their [light-path guide](https://www.1laser.com/blogs/knowledge/how-to-adjust-laser-light-path) warns that once you loosen a mirror knob, getting it back can take **four hours or more**. So check first.
 
 **How I check:**
 1. Put masking tape over the nozzle. Ignore the red dot, because it's independent of the beam.
@@ -160,15 +160,15 @@ OneLaser aligns these at the factory. Their [light-path guide](https://wiki.1las
 
 **Manual focus:** on mine, the focal distance is about **10 mm from the nozzle tip** with the stock lens. I keep a step gauge on hand to set it by hand.
 
-**Testing focus:** OneLaser has a [dot test for finding focal length](https://wiki.1laser.com/en/x-series/test-optimal-laser-focal-length) if you want to confirm the right number for your lens. A ramp test works too.
+**Testing focus:** OneLaser has a [dot test for finding focal length](https://www.1laser.com/blogs/knowledge/test-optimal-laser-focal-length) if you want to confirm the right number for your lens. A ramp test works too.
 
-**Changing lenses:** if you swap to the optional 2″ lens, read OneLaser's note on [installing a 2.5″ lens in the 2″ position](https://wiki.1laser.com/en/x-series/change-the-position-of-the-focusing-lens). Getting it wrong causes a hidden misalignment.
+**Changing lenses:** if you swap to the optional 2″ lens, read OneLaser's note on [installing a 2.5″ lens in the 2″ position](https://www.1laser.com/blogs/knowledge/change-the-position-of-the-focusing-lens). Getting it wrong causes a hidden misalignment.
 
 ### 8. Air assist
 
 **Stock air:** the built-in pump is fine for engraving.
 
-**For clean cuts:** feed it from a shop compressor. OneLaser shows how to [connect an external blower](https://wiki.1laser.com/en/x-series/connect-external-blower-laser-machine). Pull the built-in line off the blue valve and push your compressor line in.
+**For clean cuts:** feed it from a shop compressor. OneLaser shows how to [connect an external blower](https://www.1laser.com/blogs/knowledge/connect-external-blower-laser-machine). Pull the built-in line off the blue valve and push your compressor line in.
 
 **Upgrades:** the [OneLaser Air Assist Control](https://www.1laser.com/products/air-assist-for-laser-engraver-cutter?sca_ref=10053141.1zp8EjLd81){: rel="nofollow sponsored" target="_blank" } switches automatically between low air for engraving and high air for cutting. I've also installed a Liberty Controls kit on my XRF: [video](https://youtu.be/0-u7x1t1lZ0).
 
@@ -176,7 +176,7 @@ OneLaser aligns these at the factory. Their [light-path guide](https://wiki.1las
 
 ### 9. Maintenance rhythm
 
-This is OneLaser's recommended rhythm from their [maintenance guide](https://wiki.1laser.com/en/x-series/maintenance-guide):
+This is OneLaser's recommended rhythm from their [maintenance guide](https://www.1laser.com/blogs/knowledge/x-series-maintenance-guide):
 
 | How often | What to clean or check |
 |---|---|
@@ -193,7 +193,7 @@ This is OneLaser's recommended rhythm from their [maintenance guide](https://wik
 ### 10. First job
 
 1. Run test cards.
-2. Start from OneLaser's published starting parameters: [38 W RF](https://wiki.1laser.com/en/knowledge-base/material-processing/different-materials-parameters/38w) or [55 W glass](https://wiki.1laser.com/en/knowledge-base/material-processing/different-materials-parameters/55w).
+2. Start from OneLaser's published starting parameters: [38 W RF](https://www.1laser.com/blogs/knowledge/laser-settings-38w) or [55 W glass](https://www.1laser.com/blogs/knowledge/laser-settings-55w).
 3. Use the [finding your settings](../materials/starter-settings.md) method to dial it in.
 
 My [acrylic tips video](https://youtu.be/F3Cgcyrk6iM) was shot on the XRF.
@@ -215,7 +215,7 @@ My [acrylic tips video](https://youtu.be/F3Cgcyrk6iM) was shot on the XRF.
 ## Sources and more videos
 
 **OneLaser:**
-- [X Series Wiki](https://wiki.1laser.com/en/x-series)
+- [X Series Wiki](https://www.1laser.com/blogs/knowledge/tagged/x-series)
 - [X Series User Manual (2025, PDF)](https://cdn.shopify.com/s/files/1/0747/8748/7778/files/2025_OneLaser_X_Series_User_Manual_f755315f-1c5e-4a46-9cea-4fe46f786cf9.pdf?v=1750223658)
 
 **My videos:**

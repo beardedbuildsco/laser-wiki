@@ -3,13 +3,13 @@ title: OneLaser Cobra Setup Guide
 description: How to set up a OneLaser Cobra 8, 10 or 14 glass-tube CO2 laser, from OneLaser's official Cobra manual plus my own setup notes.
 ---
 
-<!-- DRAFT (not rendered): OneLaser setup reference. Sources: 1laser.com product pages and spec chart, OneLaser Wiki Cobra User's Manual (wiki.1laser.com/onelaser-cobra/user-manual), Brandt's general CO2 videos. No Brandt Cobra-specific video exists yet. Captured Nov 14, 2026. -->
+<!-- DRAFT (not rendered): OneLaser setup reference. Sources: 1laser.com product pages and spec chart, OneLaser Cobra User's Manual (www.1laser.com/blogs/knowledge/onelaser-cobra-user-manual), Brandt's general CO2 videos. No Brandt Cobra-specific video exists yet. Captured Nov 14, 2026. -->
 
 # OneLaser Cobra (8 / 10 / 14) Setup Guide
 
 The Cobra is OneLaser's **glass-tube CO₂** cabinet laser, and it's their entry point for a laser business. Of the three OneLaser lines it's the most traditional CO₂ setup: a water chiller, three mirrors and a laser key.
 
-I don't have a Cobra in my shop yet, so this page is built from OneLaser's official [Cobra user manual](https://wiki.1laser.com/onelaser-cobra/user-manual) and spec chart, plus the same glass-tube habits I use on my Hydra.
+I don't have a Cobra in my shop yet, so this page is built from OneLaser's official [Cobra user manual](https://www.1laser.com/blogs/knowledge/onelaser-cobra-user-manual) and spec chart, plus the same glass-tube habits I use on my Hydra.
 
 <div class="bb-cta bb-cta--compact" markdown="1">
 **Course:** [New Cobra owner? Master LightBurn takes you from test card to paid jobs.](https://course.beardedbuildsco.com/master-lightburn?utm_source=wiki&utm_medium=cta&utm_campaign=onelaser-cobra-setup)
@@ -78,7 +78,7 @@ The Cobra **must** have water cooling, and it doesn't come with a chiller. OneLa
 3. Connect the included **chiller alarm cable** to the **Chiller Alarm** port.
 4. Clamp both hoses.
 
-**Coolant:** fill with **distilled water**. Don't use generic coolant or car antifreeze; OneLaser warns it can leave residue and clog the lines. For winter, use their [approved antifreeze](https://wiki.1laser.com/en/accessories/approved-antifreeze) at the recommended 3:7 mix. Cold shop? See [Winterizing your laser shop](../machines/winterization.md).
+**Coolant:** fill with **distilled water**. Don't use generic coolant or car antifreeze; OneLaser warns it can leave residue and clog the lines. For winter, use their [approved antifreeze](https://www.1laser.com/blogs/knowledge/approved-antifreeze) at the recommended 3:7 mix. Cold shop? See [Winterizing your laser shop](../machines/winterization.md).
 
 **Chiller settings:** I run constant mode at about 18 °C in my un-air-conditioned shop. Here's how I [program a chiller](https://youtu.be/6aOOl0uVssQ).
 
@@ -177,7 +177,7 @@ OneLaser aligns the Cobra at the factory but recommends checking it **on arrival
 
 **First job:**
 1. Run test cards.
-2. Start from OneLaser's [100 W](https://wiki.1laser.com/en/knowledge-base/material-processing/different-materials-parameters/100w) or [130 W](https://wiki.1laser.com/en/knowledge-base/material-processing/different-materials-parameters/130w) parameter pages.
+2. Start from OneLaser's [100 W](https://www.1laser.com/blogs/knowledge/laser-settings-100w) or [130 W](https://www.1laser.com/blogs/knowledge/laser-settings-130w) parameter pages.
 3. Use the [finding your settings](../materials/starter-settings.md) method to dial it in.
 
 ### 11. Maintenance rhythm
@@ -212,8 +212,8 @@ This is from OneLaser's Cobra manual:
 ## Sources and more videos
 
 **OneLaser:**
-- [Cobra Series Wiki](https://wiki.1laser.com/en/onelaser-cobra)
-- [Cobra User's Manual (wiki)](https://wiki.1laser.com/onelaser-cobra/user-manual)
+- [Cobra Series Wiki](https://www.1laser.com/blogs/knowledge/tagged/cobra)
+- [Cobra User's Manual (wiki)](https://www.1laser.com/blogs/knowledge/onelaser-cobra-user-manual)
 
 **My glass-tube videos:**
 - [Alignment principles](https://youtu.be/6GtwjxUpEEs)
