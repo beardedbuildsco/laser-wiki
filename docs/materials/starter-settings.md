@@ -19,7 +19,7 @@ This page teaches the method. It does **not** list numeric recipes for specific 
 
 Before you burn anything, get a rough starting range. Good places to look:
 
-- **Your manufacturer's published parameters** for your machine, wattage, and lens. (For OneLaser owners, the [X-Series](../reference/onelaser-x-series-setup.md) and [Cobra](../reference/onelaser-cobra-setup.md) setup guides link to OneLaser's starting-parameter pages.)
+- **Your manufacturer's published parameters** for your machine, wattage, and lens. (For OneLaser owners, the [X-Series](../reference/onelaser-x-series-setup.md), [Hydra](../reference/onelaser-hydra-setup.md), and [Cobra](../reference/onelaser-cobra-setup.md) setup guides point to compiled LightBurn libraries on [OneLaser material libraries](../lightburn/material-libraries.md).)
 - **Community libraries and forum threads** for your laser type and wattage (diode, CO₂, fiber, or UV).
 - **The material pages on this wiki**, like [what you can laser](what-you-can-laser.md), [engraving slate](engraving-slate.md), and [fiber metal marking](fiber-metal-marking.md), for what a good result looks like and what to watch for.
 
@@ -134,6 +134,7 @@ Learn the LightBurn side in [LightBurn basics](../lightburn/lightburn-basics.md)
 ## Related reading
 
 - [What you can laser](what-you-can-laser.md)
+- [OneLaser LightBurn material libraries](../lightburn/material-libraries.md)
 - [Engraving slate](engraving-slate.md) — a worked example of this method
 - [Focus and alignment](../machines/focus-and-alignment.md)
 - [Common LightBurn errors](../troubleshooting/common-lightburn-errors.md)

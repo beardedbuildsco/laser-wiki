@@ -85,7 +85,7 @@ Layer mode that follows paths for cuts or scores.
 ## M–R
 
 **Material Library**  
-Saved power/speed/interval presets inside LightBurn.
+Saved power/speed/interval presets inside LightBurn. See [OneLaser material libraries](lightburn/material-libraries.md) for downloadable OneLaser `.clb` starter files.
 
 **MOPA**  
 Fiber laser architecture with more flexible pulse control; useful for some metal color marks and sensitive jobs.
@@ -117,7 +117,7 @@ A light vector pass that marks without fully cutting through.
 LightBurn setting controlling how the job is positioned (Absolute, Current Position, User Origin, etc.).
 
 **Test grid**  
-Matrix of small samples varying power/speed to find good settings. See [finding your settings](materials/starter-settings.md).
+Matrix of small samples varying power/speed to find good settings. See [finding your settings](materials/starter-settings.md). OneLaser starter seeds are on [OneLaser material libraries](lightburn/material-libraries.md).
 
 **User Origin**  
 Operator-defined zero, handy for jigs.

@@ -17,7 +17,7 @@ Prices are omitted on purpose (they move constantly). Prefer the product title l
 
 ## Laser machines (OneLaser)
 
-We partner with **OneLaser**. Links below include our referral; use code `BEARDEDBUILDS` for a discount when checkout accepts it. Compare current specs on each listing, and see the [laser buying guide](laser-buying-guide.md) for how to choose a machine family.
+We partner with **OneLaser**. Links below include our referral; use code `BEARDEDBUILDS` for a discount when checkout accepts it. Compare current specs on each listing, and see the [laser buying guide](laser-buying-guide.md) for how to choose a machine family. After the machine is running, load the matching LightBurn starter library from [OneLaser material libraries](../lightburn/material-libraries.md) and test those entries on scrap.
 
 ### Cobra (glass CO₂)
 
@@ -186,6 +186,7 @@ Browse every current list (including household items we skipped here): [amazon.c
 - [Laser types](../machines/laser-types.md)
 - [Ventilation and safety](../machines/ventilation-and-safety.md)
 - [CO₂ tube and mirror maintenance](../machines/co2-tube-and-mirror-maintenance.md)
+- [OneLaser LightBurn material libraries](../lightburn/material-libraries.md)
 
 ## Go further
 

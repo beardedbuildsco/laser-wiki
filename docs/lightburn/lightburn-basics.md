@@ -151,7 +151,7 @@ The most expensive LightBurn habit is guessing: run a job, it's too light, bump 
 
 *The Material Library window: save the winning settings with Create new from layer.*
 
-The full method is in [finding your settings](../materials/starter-settings.md).
+The full method is in [finding your settings](../materials/starter-settings.md). OneLaser owners can also load a compiled starter library from [OneLaser material libraries](material-libraries.md), then test those entries on scrap.
 
 ## Layers worth understanding early
 
@@ -223,6 +223,7 @@ Where people get stuck is the order. Free videos jump around, and settings, orig
 
 - [Common LightBurn errors](../troubleshooting/common-lightburn-errors.md)
 - [Finding your settings](../materials/starter-settings.md)
+- [OneLaser LightBurn material libraries](material-libraries.md)
 - [Engraving a plaque](../projects/engraving-a-plaque.md)
 - [Rotary engraving](../projects/rotary-engraving.md)
 - [Focus and alignment](../machines/focus-and-alignment.md)

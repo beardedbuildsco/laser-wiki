@@ -10,7 +10,7 @@ Plaques are a Bearded Builds staple: awards, leadership recognition, shop dedica
 **Course:** [Plaque production is smoother with Master LightBurn workflows.](https://course.beardedbuildsco.com/master-lightburn?utm_source=wiki&utm_medium=cta&utm_campaign=engraving-a-plaque)
 </div>
 
-Exact power numbers live in *your* Material Library after a [test grid](../materials/starter-settings.md). The process below is what keeps orders predictable when names and titles change on every piece.
+Exact power numbers live in *your* Material Library after a [test grid](../materials/starter-settings.md). OneLaser owners can seed that library from the [OneLaser material libraries](../lightburn/material-libraries.md), then confirm the winner on scrap. The process below is what keeps orders predictable when names and titles change on every piece.
 
 ## 1. Clarify the order
 
@@ -104,6 +104,7 @@ If you need plaques made rather than making them yourself, that is literally our
 - [LightBurn basics](../lightburn/lightburn-basics.md)
 - [Pricing laser work](../business/pricing-laser-work.md)
 - [Finding your settings](../materials/starter-settings.md)
+- [OneLaser LightBurn material libraries](../lightburn/material-libraries.md)
 - [Engraving slate](../materials/engraving-slate.md) — settings, sealing, and tips for slate plaques
 
 ## Go further

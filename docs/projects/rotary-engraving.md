@@ -72,7 +72,7 @@ Disable rotary mode when you return to flat plaques — leaving it on is a class
 
 ## Materials note
 
-Most drinkware workflows engrave **coatings** (powder coat, paint, specialized laser coatings), not solid stainless with a diode. Fiber systems mark bare metals differently. Know which stack you own.
+Most drinkware workflows engrave **coatings** (powder coat, paint, specialized laser coatings), not solid stainless with a diode. Fiber systems mark bare metals differently. Know which stack you own. OneLaser CO₂ libraries include powder-coated tumbler engraving seeds on the [OneLaser material libraries](../lightburn/material-libraries.md) page; treat those as a starting point and test on a scrap cup.
 
 ## Rotary options and walkthroughs
 
@@ -105,6 +105,7 @@ Two styles I have used:
 - [LightBurn basics](../lightburn/lightburn-basics.md)
 - [Focus and alignment](../machines/focus-and-alignment.md)
 - [Finding your settings](../materials/starter-settings.md)
+- [OneLaser LightBurn material libraries](../lightburn/material-libraries.md)
 
 ## Go further
 
