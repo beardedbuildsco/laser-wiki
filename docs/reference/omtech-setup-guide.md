@@ -112,7 +112,7 @@ The stock fans on these machines don't move enough air to clear the smoke. Plan 
 - [VIVOSUN 6″ 390 CFM](https://www.amazon.com/dp/B01DXYMJ94?tag=beardedbuilds-20){: rel="nofollow sponsored" target="_blank" }
 - [6″ flexible aluminum ducting](https://www.amazon.com/dp/B0791V19H7?tag=beardedbuilds-20){: rel="nofollow sponsored" target="_blank" }
 
-More options are on [Gear we use](../buying-guides/gear-we-use.md).
+More options are on [Lasers & gear](../buying-guides/gear-we-use.md).
 
 **Installing it:**
 

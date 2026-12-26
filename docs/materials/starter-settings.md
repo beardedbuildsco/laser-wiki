@@ -4,6 +4,9 @@ description: "How to find laser settings with a test grid instead of copying a c
 
 # Finding your settings (test grids and method)
 
+!!! tip "Still choosing a laser?"
+    If you have not picked a machine yet, start with the [laser buying guide](../buying-guides/laser-buying-guide.md) for CO₂ and shop machines, or the [diode laser buying guide](../buying-guides/diode-buying-guide.md) for a first diode.
+
 There is no universal “wood = 50% power” chart that works on every laser. Power delivery, lens, focus, air assist, material brand, and even humidity change results. And with this many machines, wattages, lenses, and materials, any list of numbers would be out of date before you finished reading it. What *does* transfer between shops, and stays useful forever, is a **method**: understand the controls, then build a test grid on your machine.
 
 <div class="bb-cta bb-cta--compact" markdown="1">

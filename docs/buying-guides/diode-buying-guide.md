@@ -26,16 +26,16 @@ Diode lasers are the cheapest way into laser engraving, and a good one can cut t
 
 ## Quick picks {#quick-picks}
 
-| If you want… | Look at | Why |
-| --- | --- | --- |
-| The cheapest way to learn LightBurn | [Atomstack A10 Pro V2](#atomstack-a10-pro-v2) or [Twotrees TTS-10 Pro](#twotrees-tts-10-pro) | Open-frame 10 W machines (A10 about $200 on Amazon, TTS-10 about $267) that run in LightBurn |
-| More cutting power under $400 | [Atomstack A20 Pro V2](#atomstack-a20-pro-v2) | 20 W for about $370 on Amazon |
-| A small, enclosed, beginner-friendly machine | [Creality Falcon A1C](#creality-falcon-a1c) | Enclosed, camera, auto focus, but only a 150 × 150 mm bed |
-| An enclosed machine with a real work area | [Creality Falcon A1](#creality-falcon-a1) or [Sculpfun E1](#sculpfun-e1) | Enclosed, camera, air assist, bigger beds |
-| Maximum cutting power per dollar | [Atomstack A40 Pro V2](#atomstack-a40-pro-v2) | 48 W open frame for about $923 at Atomstack |
-| Enclosed, 22 W, autofocus, camera | [Creality Falcon2 Pro S](#creality-falcon2-pro-s) | Everything in one cabinet, about $850 |
-| Best polish, and you don't need LightBurn | [xTool M2](#xtool-m2) | xTool Studio only. It is **not** LightBurn compatible |
-| Diode **plus** a metal-marking laser in one galvo machine | [xTool F2](#xtool-f2) / [F1 Ultra](#xtool-f1-ultra) | Small field, but LightBurn 2.2 supports them |
+| If you want… | Look at | Buy / check price | Why |
+| --- | --- | --- | --- |
+| The cheapest way to learn LightBurn | [Atomstack A10 Pro V2](#atomstack-a10-pro-v2) or [Twotrees TTS-10 Pro](#twotrees-tts-10-pro) | [A10 Amazon](https://www.amazon.com/dp/B0DHG6HZ26?tag=beardedbuilds-20){: .bb-buy-btn .bb-buy-btn--compact rel="nofollow sponsored" target="_blank" } [TTS-10 Amazon](https://www.amazon.com/dp/B0HDNCZL8V?tag=beardedbuilds-20){: .bb-buy-btn .bb-buy-btn--compact rel="nofollow sponsored" target="_blank" } | Open-frame 10 W machines (A10 about $200 on Amazon, TTS-10 about $267) that run in LightBurn |
+| More cutting power under $400 | [Atomstack A20 Pro V2](#atomstack-a20-pro-v2) | [Amazon](https://www.amazon.com/dp/B0DHG5LNKL?tag=beardedbuilds-20){: .bb-buy-btn .bb-buy-btn--compact rel="nofollow sponsored" target="_blank" } | 20 W for about $370 on Amazon |
+| A small, enclosed, beginner-friendly machine | [Creality Falcon A1C](#creality-falcon-a1c) | [Amazon](https://www.amazon.com/dp/B0H412D1NH?tag=beardedbuilds-20){: .bb-buy-btn .bb-buy-btn--compact rel="nofollow sponsored" target="_blank" } | Enclosed, camera, auto focus, but only a 150 × 150 mm bed |
+| An enclosed machine with a real work area | [Creality Falcon A1](#creality-falcon-a1) or [Sculpfun E1](#sculpfun-e1) | [A1 Amazon](https://www.amazon.com/dp/B0DRVQNYQ1?tag=beardedbuilds-20){: .bb-buy-btn .bb-buy-btn--compact rel="nofollow sponsored" target="_blank" } [E1 Amazon](https://www.amazon.com/dp/B0HCC3P56F?tag=beardedbuilds-20){: .bb-buy-btn .bb-buy-btn--compact rel="nofollow sponsored" target="_blank" } | Enclosed, camera, air assist, bigger beds |
+| Maximum cutting power per dollar | [Atomstack A40 Pro V2](#atomstack-a40-pro-v2) | [Amazon](https://www.amazon.com/dp/B0D1XR1KDH?tag=beardedbuilds-20){: .bb-buy-btn .bb-buy-btn--compact rel="nofollow sponsored" target="_blank" } | 48 W open frame; Amazon listing about $740 |
+| Enclosed, 22 W, autofocus, camera | [Creality Falcon2 Pro S](#creality-falcon2-pro-s) | [Amazon](https://www.amazon.com/dp/B0CQ2QQ8PH?tag=beardedbuilds-20){: .bb-buy-btn .bb-buy-btn--compact rel="nofollow sponsored" target="_blank" } | Everything in one cabinet, about $850 |
+| Best polish, and you don't need LightBurn | [xTool M2](#xtool-m2) | [xTool](https://www.xtool.com/products/xtool-m2-color-craft-laser-cutter-engraver?ref=BEARDEDBUILDS){: .bb-buy-btn .bb-buy-btn--compact rel="nofollow sponsored" target="_blank" } | xTool Studio only. It is **not** LightBurn compatible |
+| Diode **plus** a metal-marking laser in one galvo machine | [xTool F2](#xtool-f2) / [F1 Ultra](#xtool-f1-ultra) | [F2 xTool](https://www.xtool.com/products/xtool-f2-5w-ir-15w-diode-portable-dual-laser-engraver?ref=BEARDEDBUILDS){: .bb-buy-btn .bb-buy-btn--compact rel="nofollow sponsored" target="_blank" } [F1 Ultra xTool](https://www.xtool.com/products/xtool-f1-ultra-20w-fiber-diode-dual-laser-engraver?ref=BEARDEDBUILDS){: .bb-buy-btn .bb-buy-btn--compact rel="nofollow sponsored" target="_blank" } | Small field, but LightBurn 2.2 supports them |
 
 ## How to choose {#how-to-choose}
 
@@ -81,14 +81,17 @@ Starter machines for learning LightBurn, gifts, and small sales. All five below 
 
 **$199.99 on Amazon** (Atomstack maker price $262.90, US machine only; prices checked Dec 23, 2026)
 
+<div class="bb-buy-row" markdown="1">
+[Buy on Amazon](https://www.amazon.com/dp/B0DHG6HZ26?tag=beardedbuilds-20){: .bb-buy-btn rel="nofollow sponsored" target="_blank" }
+<span class="bb-maker-link">Maker (not affiliate): [Atomstack](https://shop.atomstack.com/products/atomstack-a10-pro-v2-laser-engraver){: rel="noopener" target="_blank" }</span>
+</div>
+
 - **Laser:** 10 W optical output, 455 nm diode
 - **Work area:** 410 × 380 mm
 - **Features:** open frame, linear-rail motion, tip-over alarm, USB and Wi-Fi, manual focus. Flame detection needs an optional Z-axis slider, and air assist is sold separately or in a bundle.
 - **Software:** LightBurn, LaserGRBL, Atomstack's own app and PC software
 - **Good for:** the cheapest sensible entry point with a big bed
 - **Watch out:** budget for air assist and glasses
-
-**Where to buy:** [Amazon](https://www.amazon.com/dp/B0DHG6HZ26?tag=beardedbuilds-20){: rel="nofollow sponsored" target="_blank" } · [Atomstack](https://shop.atomstack.com/products/atomstack-a10-pro-v2-laser-engraver){: rel="noopener" target="_blank" }
 
 ### Twotrees TTS-10 Pro {#twotrees-tts-10-pro}
 
@@ -98,14 +101,17 @@ Starter machines for learning LightBurn, gifts, and small sales. All five below 
 
 **$266.66 at Twotrees** (prices checked Dec 8, 2026)
 
+<div class="bb-buy-row" markdown="1">
+[Buy on Amazon](https://www.amazon.com/dp/B0HDNCZL8V?tag=beardedbuilds-20){: .bb-buy-btn rel="nofollow sponsored" target="_blank" }
+<span class="bb-maker-link">Maker (not affiliate): [Twotrees](https://www.twotrees3d.com/products/tts-10-pro-diode-laser-engraver-twotrees){: rel="noopener" target="_blank" }</span>
+</div>
+
 - **Laser:** 10 W optical output, about 450 nm diode, 0.08 mm spot
 - **Work area:** 300 × 300 mm
 - **Features:** open frame, aluminum frame, USB / Wi-Fi / TF card, air assist and rotary are optional add-ons
 - **Software:** LightBurn and LaserGRBL (Twotrees lists both)
 - **Good for:** smaller projects on a tight budget
 - **Watch out:** the smallest bed in this tier except the A1C; skip it if you want to engrave cutting boards or signs
-
-**Where to buy:** [Amazon](https://www.amazon.com/dp/B0HDNCZL8V?tag=beardedbuilds-20){: rel="nofollow sponsored" target="_blank" } · [Twotrees](https://www.twotrees3d.com/products/tts-10-pro-diode-laser-engraver-twotrees){: rel="noopener" target="_blank" }
 
 ### Sculpfun S9 Pro {#sculpfun-s9-pro}
 
@@ -115,14 +121,17 @@ Starter machines for learning LightBurn, gifts, and small sales. All five below 
 
 **$259.00 on Amazon** (maker clearance price $249.99, ships from China per the maker's variant; prices checked Nov 18, 2026)
 
+<div class="bb-buy-row" markdown="1">
+[Buy on Amazon](https://www.amazon.com/dp/B0GRZBGCYL?tag=beardedbuilds-20){: .bb-buy-btn rel="nofollow sponsored" target="_blank" }
+<span class="bb-maker-link">Maker (not affiliate): [Sculpfun](https://www.sculpfun.com/products/sculpfun-s9-pro-10w-laser-engraving-machine){: rel="noopener" target="_blank" }</span>
+</div>
+
 - **Laser:** 10 W diode, 450 nm, 0.06 mm spot
 - **Work area:** 400 × 410 mm
 - **Features:** open frame, fixed-focus sliding head, filter cover, power switch. No air assist in the box.
 - **Software:** LightBurn and LaserGRBL, Windows and macOS
 - **Good for:** a roomy bed and fast setup at a low price
 - **Watch out:** older platform, Class 4 with a filter cover (still wear glasses), air assist is extra
-
-**Where to buy:** [Amazon](https://www.amazon.com/dp/B0GRZBGCYL?tag=beardedbuilds-20){: rel="nofollow sponsored" target="_blank" } · [Sculpfun](https://www.sculpfun.com/products/sculpfun-s9-pro-10w-laser-engraving-machine){: rel="noopener" target="_blank" }
 
 ### Atomstack A20 Pro V2 {#atomstack-a20-pro-v2}
 
@@ -132,14 +141,17 @@ Starter machines for learning LightBurn, gifts, and small sales. All five below 
 
 **$369.99 on Amazon** (maker price $399, US Plug / machine only; prices checked Dec 26, 2026)
 
+<div class="bb-buy-row" markdown="1">
+[Buy on Amazon](https://www.amazon.com/dp/B0DHG5LNKL?tag=beardedbuilds-20){: .bb-buy-btn rel="nofollow sponsored" target="_blank" }
+<span class="bb-maker-link">Maker (not affiliate): [Atomstack](https://shop.atomstack.com/products/atomstack-ace-pro-v2){: rel="noopener" target="_blank" }</span>
+</div>
+
 - **Laser:** 20 W optical output, 455 nm, 0.08 × 0.10 mm spot
 - **Work area:** 400 × 365 mm
 - **Features:** open frame, tip-over alarm, resume after power loss, manual focus. Flame detection needs an optional Z-axis slider, and air assist is a separate kit or bundle.
 - **Software:** LightBurn, LaserGRBL, Atomstack app
 - **Good for:** the most cutting power you can get under $400
 - **Watch out:** 20 W means more heat and fire risk, so add air assist, exhaust, and supervision
-
-**Where to buy:** [Amazon](https://www.amazon.com/dp/B0DHG5LNKL?tag=beardedbuilds-20){: rel="nofollow sponsored" target="_blank" } · [Atomstack](https://shop.atomstack.com/products/atomstack-ace-pro-v2){: rel="noopener" target="_blank" }
 
 ### Creality Falcon A1C {#creality-falcon-a1c}
 
@@ -149,14 +161,17 @@ Starter machines for learning LightBurn, gifts, and small sales. All five below 
 
 **$338.99 on Amazon** (10 W version; Creality Falcon store $339 for 10 W and $269 for 5 W; prices checked Dec 23, 2026)
 
+<div class="bb-buy-row" markdown="1">
+[Buy on Amazon](https://www.amazon.com/dp/B0H412D1NH?tag=beardedbuilds-20){: .bb-buy-btn rel="nofollow sponsored" target="_blank" }
+<span class="bb-maker-link">Maker (not affiliate): [Creality Falcon](https://www.crealityfalcon.com/products/creality-falcon-a1c-laser-engraver-with-ai-camera){: rel="noopener" target="_blank" }</span>
+</div>
+
 - **Laser:** 10 W optical output, 445 nm, with swappable 5 W, 10 W, and 1.2 W IR modules (extra modules sold separately)
 - **Work area:** 150 × 150 mm (up to 148 mm tall)
 - **Features:** enclosed Class 1, auto focus, flame / tilt / lid detection. The HD camera is only on the grey version, so confirm the camera on the listing you buy.
 - **Software:** Falcon Design Space, plus LightBurn via Creality's `.lbdev` device file
 - **Good for:** a small, tidy, enclosed machine for jewelry, tags, and small gifts
 - **Watch out:** the bed is tiny. It still needs a vent path for smoke.
-
-**Where to buy:** [Amazon](https://www.amazon.com/dp/B0H412D1NH?tag=beardedbuilds-20){: rel="nofollow sponsored" target="_blank" } · [Creality Falcon](https://www.crealityfalcon.com/products/creality-falcon-a1c-laser-engraver-with-ai-camera){: rel="noopener" target="_blank" }
 
 <div class="bb-cta bb-cta--mid" markdown="1">
 **Bought a budget diode?** [Master LightBurn](https://course.beardedbuildsco.com/master-lightburn?utm_source=wiki&utm_medium=cta&utm_campaign=diode-buying-guide) walks you from first burn to repeatable, sellable work — lifetime access, one clear path.
@@ -183,14 +198,17 @@ This is where enclosures, cameras, air assist in the box, and 20 W+ beams show u
 
 **$438.99 on Amazon** (Creality Falcon store $439, in stock; prices checked Dec 23, 2026)
 
+<div class="bb-buy-row" markdown="1">
+[Buy on Amazon](https://www.amazon.com/dp/B0DRVQNYQ1?tag=beardedbuilds-20){: .bb-buy-btn rel="nofollow sponsored" target="_blank" }
+<span class="bb-maker-link">Maker (not affiliate): [Creality Falcon](https://www.crealityfalcon.com/products/falcon-a1-10w-enclosed-laser-engraver-and-cutter){: rel="noopener" target="_blank" }</span>
+</div>
+
 - **Laser:** 10 W optical output, 455 nm diode, 0.06 × 0.08 mm spot
 - **Work area:** 381 × 305 mm
 - **Features:** enclosed Class 1, CoreXY motion up to 600 mm/s, pre-calibrated camera, air assist equipment in the box, extraction fan, emergency stop
 - **Software:** Falcon Design Space, LightBurn, LaserGRBL
 - **Good for:** a beginner who wants an enclosed machine with a usable bed
 - **Watch out:** the listing has no autofocus. The Amazon title says "80W", but that is machine power, and the beam is 10 W.
-
-**Where to buy:** [Amazon](https://www.amazon.com/dp/B0DRVQNYQ1?tag=beardedbuilds-20){: rel="nofollow sponsored" target="_blank" } · [Creality Falcon](https://www.crealityfalcon.com/products/falcon-a1-10w-enclosed-laser-engraver-and-cutter){: rel="noopener" target="_blank" }
 
 ### Sculpfun E1 {#sculpfun-e1}
 
@@ -200,14 +218,17 @@ This is where enclosures, cameras, air assist in the box, and 20 W+ beams show u
 
 **$599.00 on Amazon** (maker price $499 for the 12 W single-laser model; prices checked Nov 18, 2026)
 
+<div class="bb-buy-row" markdown="1">
+[Buy on Amazon](https://www.amazon.com/dp/B0HCC3P56F?tag=beardedbuilds-20){: .bb-buy-btn rel="nofollow sponsored" target="_blank" }
+<span class="bb-maker-link">Maker (not affiliate): [Sculpfun](https://www.sculpfun.com/products/sculpfun-e1-enclosed-dual-laser-engraving-machine){: rel="noopener" target="_blank" }</span>
+</div>
+
 - **Laser:** 12 W optical output, 455 nm, 0.04 × 0.06 mm spot (a 3 W 1064 nm IR module is sold as a dual version)
 - **Work area:** 400 × 320 mm
 - **Features:** enclosed Class 1, CoreXY, built-in camera, air pump and honeycomb panel, dual exhaust fans, up to 42 mm material thickness. Manual focus.
 - **Software:** Sculpfun Space, LightBurn, LaserGRBL
 - **Good for:** an enclosed machine at a lower price than the other cabinets
 - **Watch out:** the maker's own store is $100 cheaper than Amazon right now, so compare. Camera calibration and manual focusing are on you.
-
-**Where to buy:** [Amazon](https://www.amazon.com/dp/B0HCC3P56F?tag=beardedbuilds-20){: rel="nofollow sponsored" target="_blank" } · [Sculpfun](https://www.sculpfun.com/products/sculpfun-e1-enclosed-dual-laser-engraving-machine){: rel="noopener" target="_blank" }
 
 ### Atomstack A40 Pro V2 {#atomstack-a40-pro-v2}
 
@@ -217,14 +238,17 @@ This is where enclosures, cameras, air assist in the box, and 20 W+ beams show u
 
 **$922.90 at Atomstack** (US Plug / machine only with the F60 air-assist kit; the $40 Christmas discount behind the Dec 23 $882.90 price has ended). Amazon showed **$739.99** for the A40 Pro V2 listing (prices checked Dec 26, 2026). The $829 extension bundle is sold out.
 
+<div class="bb-buy-row" markdown="1">
+[Buy on Amazon](https://www.amazon.com/dp/B0D1XR1KDH?tag=beardedbuilds-20){: .bb-buy-btn rel="nofollow sponsored" target="_blank" }
+<span class="bb-maker-link">Maker (not affiliate): [Atomstack](https://atomstack.com/products/atomstack-ace-a40-pro-v2-laser-engraver){: rel="noopener" target="_blank" }</span>
+</div>
+
 - **Laser:** switchable 48 W / 24 W diode head (Atomstack's rating, not independently measured), 0.08 × 0.10 mm spot
 - **Work area:** 385 × 400 mm, expandable to 385 × 850 mm with an extension kit
 - **Features:** open frame, one-key auto focus, air assist included, flame and tilt detection, no camera
 - **Software:** Atomstack software; in LightBurn, add it as a standard **GRBL** device (community-confirmed)
 - **Good for:** thick wood and acrylic cutting in a shop or garage with real ventilation
 - **Watch out:** a serious fire risk if left alone. It is open frame, so use glasses and exhaust. Amazon also sells a 44 W variant of the A40, so confirm the exact model.
-
-**Where to buy:** [Amazon](https://www.amazon.com/dp/B0D1XR1KDH?tag=beardedbuilds-20){: rel="nofollow sponsored" target="_blank" } · [Atomstack](https://atomstack.com/products/atomstack-ace-a40-pro-v2-laser-engraver){: rel="noopener" target="_blank" }
 
 ### Sculpfun E1 Pro {#sculpfun-e1-pro}
 
@@ -234,14 +258,17 @@ This is where enclosures, cameras, air assist in the box, and 20 W+ beams show u
 
 **$799.00 on Amazon** (maker price $799, marked down from $949; prices checked Nov 18, 2026)
 
+<div class="bb-buy-row" markdown="1">
+[Buy on Amazon](https://www.amazon.com/dp/B0HJMMB3B2?tag=beardedbuilds-20){: .bb-buy-btn rel="nofollow sponsored" target="_blank" }
+<span class="bb-maker-link">Maker (not affiliate): [Sculpfun](https://www.sculpfun.com/products/sculpfun-e1-pro-enclosed-dual-laser-engraving-machine){: rel="noopener" target="_blank" }</span>
+</div>
+
 - **Laser:** 21 W optical output, 455 nm, 0.04 × 0.06 mm spot; cuts up to 12 mm wood in one pass per the maker
 - **Work area:** 400 × 320 mm
 - **Features:** enclosed Class 1, CoreXY, built-in camera, air pump, honeycomb, dual exhaust fans. Manual focus.
 - **Software:** Sculpfun Space, LightBurn
 - **Good for:** an enclosed machine that can also cut
 - **Watch out:** Amazon showed no availability message when checked, so confirm stock before ordering.
-
-**Where to buy:** [Amazon](https://www.amazon.com/dp/B0HJMMB3B2?tag=beardedbuilds-20){: rel="nofollow sponsored" target="_blank" } · [Sculpfun](https://www.sculpfun.com/products/sculpfun-e1-pro-enclosed-dual-laser-engraving-machine){: rel="noopener" target="_blank" }
 
 ### Ortur Laser Master 3 {#ortur-laser-master-3}
 
@@ -251,14 +278,16 @@ This is where enclosures, cameras, air assist in the box, and 20 W+ beams show u
 
 **$829 for the 20 W Basic model at Ortur** (list $1,399; prices checked Nov 18, 2026). We did not verify an Amazon listing for this model, so this is a **maker link only**.
 
+<div class="bb-buy-row" markdown="1">
+<span class="bb-maker-link">Maker (not affiliate): [Ortur](https://www.orturlaser.com/products/ortur-laser-master-3-lm3){: rel="noopener" target="_blank" }</span>
+</div>
+
 - **Laser:** 20 W (also sold as 10 W at $499 and 40 W at $1,299 on the same page)
 - **Work area:** 400 × 380 mm for 20 W and 40 W (400 × 400 mm for 10 W), extendable to 400 × 850 mm
 - **Features:** open frame, free Ortur air pump with the 20 W and 40 W models, USB, Wi-Fi, and TF card
 - **Software:** Ortur app, LightBurn, LaserGRBL
 - **Good for:** a hobbyist who wants an open-frame machine from a long-running brand
 - **Watch out:** no enclosure and no camera listed. Check Ortur's current price, because it changes often.
-
-**Where to buy:** [Ortur](https://www.orturlaser.com/products/ortur-laser-master-3-lm3){: rel="noopener" target="_blank" }
 
 ### Creality Falcon2 Pro S {#creality-falcon2-pro-s}
 
@@ -268,6 +297,11 @@ This is where enclosures, cameras, air assist in the box, and 20 W+ beams show u
 
 **$849 for the 22 W single unit** at Creality Falcon and on Amazon (Basic Kits $949 and $959; All-in-one kit $999). **The single unit is in stock as of Dec 26, 2026. The Basic Kits and All-in-one kit remain sold out.**
 
+<div class="bb-buy-row" markdown="1">
+[Buy on Amazon](https://www.amazon.com/dp/B0CQ2QQ8PH?tag=beardedbuilds-20){: .bb-buy-btn rel="nofollow sponsored" target="_blank" }
+<span class="bb-maker-link">Maker (not affiliate): [Creality Falcon](https://www.crealityfalcon.com/products/falcon2-pro-s-22w-enclosed-diode-laser-engraver){: rel="noopener" target="_blank" }</span>
+</div>
+
 - **Laser:** 22 W optical output, 455 nm diode (a 40 W Pro S exists above this tier)
 - **Work area:** 13.98 × 15.35 in per the US maker page (Creality's UK page lists 400 × 415 mm — confirm before you buy)
 - **Features:** enclosed Class 1, integrated air assist, built-in top camera, one-click autofocus, flame and lens monitoring, drawer for debris
@@ -275,14 +309,9 @@ This is where enclosures, cameras, air assist in the box, and 20 W+ beams show u
 - **Good for:** a small business that wants a ready-to-run enclosed diode
 - **Watch out:** the Amazon title says "120000mW", which is machine power. It still needs exhaust or a purifier.
 
-**Where to buy:** [Amazon](https://www.amazon.com/dp/B0CQ2QQ8PH?tag=beardedbuilds-20){: rel="nofollow sponsored" target="_blank" } · [Creality Falcon](https://www.crealityfalcon.com/products/falcon2-pro-s-22w-enclosed-diode-laser-engraver){: rel="noopener" target="_blank" }
-
 ## Tier 3: Notable xTool diode lasers {#xtool}
 
 xTool makes the most polished diode machines, with strong cameras, software, and accessories. The catch for LightBurn users: **xTool's M2 does not work with LightBurn**, and **LightBurn can't use xTool's built-in cameras on any model**. Prices below are from xtool.com on Nov 18, 2026, except the F1 Ultra, which was rechecked Dec 26, 2026. The M2 standalone prices were the same on Dec 12, 2026, and every M2 variant was in stock. The S1 row was rechecked that day and is sold out.
-
-!!! warning "xTool affiliate links pending"
-    xTool links on this page are Bearded Builds affiliate links. Buying through them supports the wiki at no extra cost to you.
 
 | Laser | Price (xtool.com) | Diode output | Work area | Air assist | Enclosure | Camera / autofocus | LightBurn |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -300,6 +329,10 @@ xTool makes the most polished diode machines, with strong cameras, software, and
 
 **$499 (10 W) · $899 (20 W) · $1,299 (40 W) standalone** at xtool.com; bundles run higher (prices checked Nov 18, 2026)
 
+<div class="bb-buy-row" markdown="1">
+[Buy at xtool.com](https://www.xtool.com/products/xtool-m2-color-craft-laser-cutter-engraver?ref=BEARDEDBUILDS){: .bb-buy-btn rel="nofollow sponsored" target="_blank" }
+</div>
+
 - **Laser:** 10, 20, or 40 W blue diode (445 nm). A 3 W IR module and a CMYK inkjet module are optional add-ons.
 - **Work area:** 426 × 320 mm (40 W: 426 × 312 mm)
 - **Cutting (maker figures, single pass):** basswood up to 8 / 10 / 15 mm and black acrylic up to 3 / 8 / 11 mm for 10 / 20 / 40 W
@@ -307,8 +340,6 @@ xTool makes the most polished diode machines, with strong cameras, software, and
 - **Software:** xTool Studio (Windows and macOS). **Not compatible with LightBurn.**
 - **Good for:** crafters who want print-and-cut and an all-in-one experience and don't plan to use LightBurn
 - **Watch out:** if you want to learn LightBurn, pick another machine. The M2 has no external air port, so you can't use your own air pump.
-
-**Where to buy:** [Buy the xTool M2 at xtool.com](https://www.xtool.com/products/xtool-m2-color-craft-laser-cutter-engraver?ref=BEARDEDBUILDS){: rel="nofollow sponsored" target="_blank" }
 
 ### xTool F2 {#xtool-f2}
 
@@ -318,14 +349,16 @@ xTool makes the most polished diode machines, with strong cameras, software, and
 
 **$1,299 standalone** at xtool.com (bundles from $1,449; prices checked Nov 18, 2026)
 
+<div class="bb-buy-row" markdown="1">
+[Buy at xtool.com](https://www.xtool.com/products/xtool-f2-5w-ir-15w-diode-portable-dual-laser-engraver?ref=BEARDEDBUILDS){: .bb-buy-btn rel="nofollow sponsored" target="_blank" }
+</div>
+
 - **Laser:** 15 W blue **galvo** diode plus a 5 W 1064 nm IR laser. The IR laser is a different laser type, used for metal marking.
 - **Work area:** 115 × 115 mm, 115 × 400 mm with the Slide Extension, up to 120 mm tall
 - **Features:** 50 MP camera with autofocus, up to 6,000 mm/s, compact eye-safe design for on-site engraving. Great for tags, jewelry, and market booths. It is not a cutting workhorse.
 - **Software:** xTool Studio and LightBurn (LightBurn 2.2 or newer, with the latest firmware). LightBurn can't use the camera.
 - **Good for:** small-batch, high-detail work, especially if you also want to mark metal
 - **Watch out:** the tiny field. Its diode cuts less than the open-frame diodes above, and customer reviews on xTool's page note limits cutting leather.
-
-**Where to buy:** [Buy the xTool F2 at xtool.com](https://www.xtool.com/products/xtool-f2-5w-ir-15w-diode-portable-dual-laser-engraver?ref=BEARDEDBUILDS){: rel="nofollow sponsored" target="_blank" }
 
 ### xTool S1 {#xtool-s1}
 
@@ -335,7 +368,9 @@ The in-stock enclosed xTool diode in this slot is the [xTool M2](#xtool-m2). Sta
 
 If you already own an S1, LightBurn still runs it over USB and does not use the cameras. The S1 bed is 498 × 319 mm, with optional Smart Air Assist and a pass-through for long pieces.
 
-**Where to buy:** [Buy the xTool M2 at xtool.com](https://www.xtool.com/products/xtool-m2-color-craft-laser-cutter-engraver?ref=BEARDEDBUILDS){: rel="nofollow sponsored" target="_blank" }
+<div class="bb-buy-row" markdown="1">
+[Buy at xtool.com](https://www.xtool.com/products/xtool-m2-color-craft-laser-cutter-engraver?ref=BEARDEDBUILDS){: .bb-buy-btn rel="nofollow sponsored" target="_blank" }
+</div>
 
 ### xTool F1 Ultra {#xtool-f1-ultra}
 
@@ -345,14 +380,16 @@ If you already own an S1, LightBurn still runs it over USB and does not use the 
 
 **$2,999 standalone** at xtool.com (compare-at $3,599; the conveyor bundle is $3,449; prices checked Dec 26, 2026)
 
+<div class="bb-buy-row" markdown="1">
+[Buy at xtool.com](https://www.xtool.com/products/xtool-f1-ultra-20w-fiber-diode-dual-laser-engraver?ref=BEARDEDBUILDS){: .bb-buy-btn rel="nofollow sponsored" target="_blank" }
+</div>
+
 - **Laser:** 20 W blue **galvo** diode plus 20 W fiber. The diode cuts wood up to 15 mm and acrylic up to 12 mm per xTool, in multiple passes. The fiber is for metal.
 - **Work area:** 220 × 220 mm, 220 × 500 mm with the conveyor
 - **Features:** 16 MP camera, autofocus, up to 10,000 mm/s, enclosed cover with fire safety stop
 - **Software:** xTool Studio; LightBurn 2.2 supports it, including switching between the two laser sources (update firmware first, and the camera doesn't work in LightBurn)
 - **Good for:** a small shop that wants one machine for wood, acrylic, and metal marking
 - **Watch out:** price, and the field is small compared with a gantry diode
-
-**Where to buy:** [Buy the xTool F1 Ultra at xtool.com](https://www.xtool.com/products/xtool-f1-ultra-20w-fiber-diode-dual-laser-engraver?ref=BEARDEDBUILDS){: rel="nofollow sponsored" target="_blank" }
 
 ### xTool F2 Ultra {#xtool-f2-ultra}
 
@@ -362,14 +399,16 @@ If you already own an S1, LightBurn still runs it over USB and does not use the 
 
 **$5,299 for the dual laser (60 W MOPA fiber + 40 W diode)** standalone (prices checked Nov 18, 2026)
 
+<div class="bb-buy-row" markdown="1">
+[Buy at xtool.com](https://www.xtool.com/products/xtool-f2-ultra-60w-mopa-40w-diode-dual-laser-engraver?ref=BEARDEDBUILDS){: .bb-buy-btn rel="nofollow sponsored" target="_blank" }
+</div>
+
 - **Laser:** 40 W blue diode plus a 60 W MOPA fiber for color marking and cutting thin metal
 - **Work area:** 220 × 220 mm, 220 × 500 mm with the conveyor
 - **Features:** dual 48 MP cameras, up to 15,000 mm/s, enclosed with eye-protection cover and fire safety stop
 - **Software:** xTool Studio; LightBurn 2.2.0 and above supports it (not the cameras)
 - **Good for:** a business marking metal at volume that also wants a diode for wood, acrylic, and leather
 - **Watch out:** this is a metal-marking machine first and a diode second. It is far out of hobby-diode price territory.
-
-**Where to buy:** [Buy the xTool F2 Ultra at xtool.com](https://www.xtool.com/products/xtool-f2-ultra-60w-mopa-40w-diode-dual-laser-engraver?ref=BEARDEDBUILDS){: rel="nofollow sponsored" target="_blank" }
 
 !!! note "Older xTool models"
     xTool's D1 Pro, M1 Ultra, and the original F1 are no longer sold as new units on xtool.com's US store as of Nov 18, 2026. The original F1 shows up only as a refurbished unit. The S1 is no longer sold new either, and its refurbished listing was sold out on Dec 12, 2026. The enclosed diode to buy is the [M2](#xtool-m2). LightBurn still supports the D1 Pro, the F1, and an S1 you already own. If you find one used, check firmware and compatibility first.
@@ -378,7 +417,7 @@ If you already own an S1, LightBurn still runs it over USB and does not use the 
 
 1. **Ventilation first.** Every diode makes smoke, enclosed or not. See [ventilation and safety](../machines/ventilation-and-safety.md).
 2. **Eye protection.** Wear glasses rated for blue diode light on open frames, and keep pets and kids away. See [laser eye safety and fire](../safety/laser-eye-safety-and-fire.md).
-3. **Budget the extras.** Air assist, honeycomb, exhaust, a fire extinguisher, rotary, and test materials add up. Our [laser buying guide](laser-buying-guide.md) and [gear we use](gear-we-use.md) cover them.
+3. **Budget the extras.** Air assist, honeycomb, exhaust, a fire extinguisher, rotary, and test materials add up. Our [laser buying guide](laser-buying-guide.md) and [Lasers & gear](gear-we-use.md) cover them.
 4. **Focus and alignment.** See [focus and alignment](../machines/focus-and-alignment.md) for dialing in the beam.
 5. **Know the diode's limits.** If clear acrylic or bare metal is your main work, look at CO₂ or fiber. See [laser types](../machines/laser-types.md).
 6. **Check the price again.** These are Nov 18, 2026 snapshots, except the Dec 8 TTS-10 Pro maker-price recheck, the Dec 12, 2026 S1 stock check, the Dec 23, 2026 rechecks for the A10 Pro V2, Falcon A1C, and Falcon A1, and the Dec 26, 2026 rechecks for the A20 Pro V2, A40 Pro V2, Falcon2 Pro S, and F1 Ultra called out above.
@@ -386,7 +425,7 @@ If you already own an S1, LightBurn still runs it over USB and does not use the 
 ## Related reading
 
 - [Laser buying guide](laser-buying-guide.md)
-- [Gear we use](gear-we-use.md)
+- [Lasers & gear](gear-we-use.md)
 - [Laser types: diode, CO₂, fiber, and UV](../machines/laser-types.md)
 - [Ventilation and safety](../machines/ventilation-and-safety.md)
 - [LightBurn basics](../lightburn/lightburn-basics.md)

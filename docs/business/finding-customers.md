@@ -212,7 +212,7 @@ A simple checklist if you are starting from near zero local demand. Adjust dates
 - [Rotary engraving](../projects/rotary-engraving.md) — tumblers and drinkware that local businesses reorder
 - [Laser buying guide](../buying-guides/laser-buying-guide.md) — match machine to the lane you picked
 - [Fiber laser basics and marking](../machines/fiber-laser-basics-and-marking.md) — industrial tags and metal work
-- [Gear we use](../buying-guides/gear-we-use.md) — machines and shop supplies we actually run
+- [Lasers & gear](../buying-guides/gear-we-use.md) — machines and shop supplies we actually run
 
 ## Go further
 
