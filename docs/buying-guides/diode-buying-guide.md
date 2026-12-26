@@ -13,7 +13,7 @@ Diode lasers are the cheapest way into laser engraving, and a good one can cut t
 **Course:** [Any of these machines runs in LightBurn — Master LightBurn ($249) is how you get good with it.](https://course.beardedbuildsco.com/master-lightburn?utm_source=wiki&utm_medium=cta&utm_campaign=diode-buying-guide)
 </div>
 
-**Prices checked Nov 18, 2026** from the maker's store and Amazon. The Twotrees TTS-10 Pro maker price was rechecked Dec 8, 2026. The refurbished xTool S1 was rechecked Dec 12, 2026 and is sold out, so that buy link now goes to the in-stock [xTool M2](#xtool-m2). The Atomstack A10 Pro V2, Atomstack A40 Pro V2, Creality Falcon A1C, Creality Falcon A1, and xTool F1 Ultra prices were rechecked Dec 23, 2026. Diode prices move weekly (sales, coupons, bundles), so treat every price here as a snapshot and click through for today's number.
+**Prices checked Nov 18, 2026** from the maker's store and Amazon. The Twotrees TTS-10 Pro maker price was rechecked Dec 8, 2026. The refurbished xTool S1 was rechecked Dec 12, 2026 and is sold out, so that buy link now goes to the in-stock [xTool M2](#xtool-m2). The Atomstack A10 Pro V2, Creality Falcon A1C, and Creality Falcon A1 prices were rechecked Dec 23, 2026. The Atomstack A20 Pro V2, Atomstack A40 Pro V2, Creality Falcon2 Pro S, and xTool F1 Ultra prices were rechecked Dec 26, 2026. Diode prices move weekly (sales, coupons, bundles), so treat every price here as a snapshot and click through for today's number.
 
 ## Jump to {#jump}
 
@@ -29,11 +29,11 @@ Diode lasers are the cheapest way into laser engraving, and a good one can cut t
 | If you want… | Look at | Why |
 | --- | --- | --- |
 | The cheapest way to learn LightBurn | [Atomstack A10 Pro V2](#atomstack-a10-pro-v2) or [Twotrees TTS-10 Pro](#twotrees-tts-10-pro) | Open-frame 10 W machines (A10 about $200 on Amazon, TTS-10 about $267) that run in LightBurn |
-| More cutting power under $400 | [Atomstack A20 Pro V2](#atomstack-a20-pro-v2) | 20 W for about $390 |
+| More cutting power under $400 | [Atomstack A20 Pro V2](#atomstack-a20-pro-v2) | 20 W for about $370 on Amazon |
 | A small, enclosed, beginner-friendly machine | [Creality Falcon A1C](#creality-falcon-a1c) | Enclosed, camera, auto focus, but only a 150 × 150 mm bed |
 | An enclosed machine with a real work area | [Creality Falcon A1](#creality-falcon-a1) or [Sculpfun E1](#sculpfun-e1) | Enclosed, camera, air assist, bigger beds |
-| Maximum cutting power per dollar | [Atomstack A40 Pro V2](#atomstack-a40-pro-v2) | 48 W open frame for about $883 at Atomstack |
-| Enclosed, 22 W, autofocus, camera | [Creality Falcon2 Pro S](#creality-falcon2-pro-s) | Everything in one cabinet, about $900 |
+| Maximum cutting power per dollar | [Atomstack A40 Pro V2](#atomstack-a40-pro-v2) | 48 W open frame for about $923 at Atomstack |
+| Enclosed, 22 W, autofocus, camera | [Creality Falcon2 Pro S](#creality-falcon2-pro-s) | Everything in one cabinet, about $850 |
 | Best polish, and you don't need LightBurn | [xTool M2](#xtool-m2) | xTool Studio only. It is **not** LightBurn compatible |
 | Diode **plus** a metal-marking laser in one galvo machine | [xTool F2](#xtool-f2) / [F1 Ultra](#xtool-f1-ultra) | Small field, but LightBurn 2.2 supports them |
 
@@ -70,7 +70,7 @@ Starter machines for learning LightBurn, gifts, and small sales. All five below 
 | [Atomstack A10 Pro V2](#atomstack-a10-pro-v2) | $199.99 Amazon · $262.90 maker (Dec 23) | 10 W | 410 × 380 mm | Optional add-on | Open frame | No / manual focus | Yes |
 | [Twotrees TTS-10 Pro](#twotrees-tts-10-pro) | $266.66 maker (Dec 8) | 10 W | 300 × 300 mm | Optional add-on | Open frame | No / manual focus | Yes |
 | [Sculpfun S9 Pro](#sculpfun-s9-pro) | $259.00 Amazon · $249.99 maker (Nov 18) | 10 W | 400 × 410 mm | Optional add-on | Open frame | No / manual focus | Yes |
-| [Atomstack A20 Pro V2](#atomstack-a20-pro-v2) | $389.99 Amazon · $369 maker (Nov 18) | 20 W | 400 × 365 mm | Optional add-on | Open frame | No / manual focus | Yes |
+| [Atomstack A20 Pro V2](#atomstack-a20-pro-v2) | $369.99 Amazon · $399 maker (Dec 26) | 20 W | 400 × 365 mm | Optional add-on | Open frame | No / manual focus | Yes |
 | [Creality Falcon A1C](#creality-falcon-a1c) | $338.99 Amazon · $339 maker, 10 W (Dec 23) | 10 W | 150 × 150 mm | Not listed | Enclosed, Class 1 | Camera (grey version) / auto focus | Yes |
 
 ### Atomstack A10 Pro V2 {#atomstack-a10-pro-v2}
@@ -130,7 +130,7 @@ Starter machines for learning LightBurn, gifts, and small sales. All five below 
 
 *Image: Atomstack*
 
-**$389.99 on Amazon** (maker price $369, machine only; prices checked Nov 18, 2026)
+**$369.99 on Amazon** (maker price $399, US Plug / machine only; prices checked Dec 26, 2026)
 
 - **Laser:** 20 W optical output, 455 nm, 0.08 × 0.10 mm spot
 - **Work area:** 400 × 365 mm
@@ -170,10 +170,10 @@ This is where enclosures, cameras, air assist in the box, and 20 W+ beams show u
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [Creality Falcon A1](#creality-falcon-a1) | $438.99 Amazon · $439 maker (Dec 23) | 10 W | 381 × 305 mm | Included | Enclosed, Class 1 | Camera / no autofocus listed | Yes |
 | [Sculpfun E1](#sculpfun-e1) | $599.00 Amazon · $499 maker (Nov 18) | 12 W | 400 × 320 mm | Air pump included | Enclosed, Class 1 | Camera / manual focus | Yes |
-| [Atomstack A40 Pro V2](#atomstack-a40-pro-v2) | $882.90 maker (Dec 23) | 48 W / 24 W switchable (maker rating) | 385 × 400 mm | Included (F60 kit) | Open frame | No camera / auto focus | Yes (as GRBL) |
+| [Atomstack A40 Pro V2](#atomstack-a40-pro-v2) | $739.99 Amazon · $922.90 maker (Dec 26) | 48 W / 24 W switchable (maker rating) | 385 × 400 mm | Included (F60 kit) | Open frame | No camera / auto focus | Yes (as GRBL) |
 | [Sculpfun E1 Pro](#sculpfun-e1-pro) | $799.00 Amazon · $799 maker (Nov 18) | 21 W | 400 × 320 mm | Air pump included | Enclosed, Class 1 | Camera / manual focus | Yes |
 | [Ortur Laser Master 3 (20 W)](#ortur-laser-master-3) | $829 maker (Nov 18) | 20 W | 400 × 380 mm | Air pump included | Open frame | Not listed | Yes |
-| [Creality Falcon2 Pro S 22W](#creality-falcon2-pro-s) | $899 maker (kits $949–$999) — **sold out** (Nov 28) | 22 W | 13.98 × 15.35 in (see note) | Integrated | Enclosed, Class 1 | Camera / one-click autofocus | Yes |
+| [Creality Falcon2 Pro S 22W](#creality-falcon2-pro-s) | $849 Amazon · $849 maker, in stock (kits $949–$999 sold out) (Dec 26) | 22 W | 13.98 × 15.35 in (see note) | Integrated | Enclosed, Class 1 | Camera / one-click autofocus | Yes |
 
 ### Creality Falcon A1 {#creality-falcon-a1}
 
@@ -215,7 +215,7 @@ This is where enclosures, cameras, air assist in the box, and 20 W+ beams show u
 
 *Image: Atomstack*
 
-**$882.90 at Atomstack** (US machine only with the F60 air-assist kit, after Atomstack's automatic $40 Christmas discount from $922.90; Amazon showed $739.99 for the A40 Pro V2 listing; prices checked Dec 23, 2026). The $829 extension bundle is sold out.
+**$922.90 at Atomstack** (US Plug / machine only with the F60 air-assist kit; the $40 Christmas discount behind the Dec 23 $882.90 price has ended). Amazon showed **$739.99** for the A40 Pro V2 listing (prices checked Dec 26, 2026). The $829 extension bundle is sold out.
 
 - **Laser:** switchable 48 W / 24 W diode head (Atomstack's rating, not independently measured), 0.08 × 0.10 mm spot
 - **Work area:** 385 × 400 mm, expandable to 385 × 850 mm with an extension kit
@@ -266,7 +266,7 @@ This is where enclosures, cameras, air assist in the box, and 20 W+ beams show u
 
 *Image: Creality*
 
-**$899 for the 22 W single unit** at Creality Falcon (Basic Kits $949 and $959; All-in-one Kits $999). **All variants showed as out of stock on crealityfalcon.com as of Nov 28, 2026.**
+**$849 for the 22 W single unit** at Creality Falcon and on Amazon (Basic Kits $949 and $959; All-in-one kit $999). **The single unit is in stock as of Dec 26, 2026. The Basic Kits and All-in-one kit remain sold out.**
 
 - **Laser:** 22 W optical output, 455 nm diode (a 40 W Pro S exists above this tier)
 - **Work area:** 13.98 × 15.35 in per the US maker page (Creality's UK page lists 400 × 415 mm — confirm before you buy)
@@ -279,7 +279,7 @@ This is where enclosures, cameras, air assist in the box, and 20 W+ beams show u
 
 ## Tier 3: Notable xTool diode lasers {#xtool}
 
-xTool makes the most polished diode machines, with strong cameras, software, and accessories. The catch for LightBurn users: **xTool's M2 does not work with LightBurn**, and **LightBurn can't use xTool's built-in cameras on any model**. Prices below are from xtool.com on Nov 18, 2026, except the F1 Ultra, which was rechecked Dec 23, 2026. The M2 standalone prices were the same on Dec 12, 2026, and every M2 variant was in stock. The S1 row was rechecked that day and is sold out.
+xTool makes the most polished diode machines, with strong cameras, software, and accessories. The catch for LightBurn users: **xTool's M2 does not work with LightBurn**, and **LightBurn can't use xTool's built-in cameras on any model**. Prices below are from xtool.com on Nov 18, 2026, except the F1 Ultra, which was rechecked Dec 26, 2026. The M2 standalone prices were the same on Dec 12, 2026, and every M2 variant was in stock. The S1 row was rechecked that day and is sold out.
 
 !!! warning "xTool affiliate links pending"
     xTool links on this page are Bearded Builds affiliate links. Buying through them supports the wiki at no extra cost to you.
@@ -289,7 +289,7 @@ xTool makes the most polished diode machines, with strong cameras, software, and
 | [xTool M2](#xtool-m2) | $499 (10 W) · $899 (20 W) · $1,299 (40 W) | 10 / 20 / 40 W | 426 × 320 mm (40 W: 426 × 312 mm) | Built-in pump | Enclosed, Class 1 | Dual cameras / auto focus | **No** |
 | [xTool F2](#xtool-f2) | $1,299 | 15 W diode + 5 W IR | 115 × 115 mm | Not listed | Enclosed, eye-safe | 50 MP camera / autofocus | Yes (2.2, no cameras) |
 | [xTool S1](#xtool-s1) | Sold out Dec 12, 2026 (0 of 5 refurbished variants). In-stock enclosed replacement: [M2](#xtool-m2), $499 (10 W) · $899 (20 W) · $1,299 (40 W) | 10 / 20 / 40 W | 498 × 319 mm | Optional Smart Air Assist | Enclosed, Class 1 | Dual cameras / auto focus | Yes (USB) |
-| [xTool F1 Ultra](#xtool-f1-ultra) | $2,299 standalone (MSRP $2,999; Dec 23) | 20 W diode + 20 W fiber | 220 × 220 mm | Not listed | Enclosed, safety cover | 16 MP camera / autofocus | Yes (2.2, no cameras) |
+| [xTool F1 Ultra](#xtool-f1-ultra) | $2,999 standalone (compare-at $3,599; Dec 26) | 20 W diode + 20 W fiber | 220 × 220 mm | Not listed | Enclosed, safety cover | 16 MP camera / autofocus | Yes (2.2, no cameras) |
 | [xTool F2 Ultra](#xtool-f2-ultra) | $5,299 dual (60 W MOPA + 40 W diode) | 40 W diode + 60 W MOPA fiber | 220 × 220 mm | Not listed | Enclosed, safety cover | Dual 48 MP cameras / autofocus | Yes (2.2+, no cameras) |
 
 ### xTool M2 {#xtool-m2}
@@ -343,7 +343,7 @@ If you already own an S1, LightBurn still runs it over USB and does not use the 
 
 *Image: xTool*
 
-**$2,299 standalone** at xtool.com (MSRP $2,999; the conveyor bundle is $2,749; prices checked Dec 23, 2026)
+**$2,999 standalone** at xtool.com (compare-at $3,599; the conveyor bundle is $3,449; prices checked Dec 26, 2026)
 
 - **Laser:** 20 W blue **galvo** diode plus 20 W fiber. The diode cuts wood up to 15 mm and acrylic up to 12 mm per xTool, in multiple passes. The fiber is for metal.
 - **Work area:** 220 × 220 mm, 220 × 500 mm with the conveyor
@@ -381,7 +381,7 @@ If you already own an S1, LightBurn still runs it over USB and does not use the 
 3. **Budget the extras.** Air assist, honeycomb, exhaust, a fire extinguisher, rotary, and test materials add up. Our [laser buying guide](laser-buying-guide.md) and [gear we use](gear-we-use.md) cover them.
 4. **Focus and alignment.** See [focus and alignment](../machines/focus-and-alignment.md) for dialing in the beam.
 5. **Know the diode's limits.** If clear acrylic or bare metal is your main work, look at CO₂ or fiber. See [laser types](../machines/laser-types.md).
-6. **Check the price again.** These are Nov 18, 2026 snapshots, except the Dec 8 TTS-10 Pro maker-price recheck, the Dec 12, 2026 S1 stock check, and the Dec 23, 2026 rechecks for the A10 Pro V2, A40 Pro V2, Falcon A1C, Falcon A1, and F1 Ultra called out above.
+6. **Check the price again.** These are Nov 18, 2026 snapshots, except the Dec 8 TTS-10 Pro maker-price recheck, the Dec 12, 2026 S1 stock check, the Dec 23, 2026 rechecks for the A10 Pro V2, Falcon A1C, and Falcon A1, and the Dec 26, 2026 rechecks for the A20 Pro V2, A40 Pro V2, Falcon2 Pro S, and F1 Ultra called out above.
 
 ## Related reading
 
