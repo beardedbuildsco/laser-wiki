@@ -23,7 +23,7 @@ Slate is a stone, so it behaves a little differently from wood or leather. Here 
 | **Diode** (blue, ~450 nm) | Works well, just slower | xTool says a diode is more than enough for slate and suggests about 20 W of optical output if you want a more prominent mark. Lower-wattage diodes still work. They just need slower speeds. |
 | **Fiber** | Mixed. Workable on dark slate | Trotec says fiber is the wrong wavelength for stone, while xTool and Thunder Laser publish fiber settings for slate. Treat it as an option for dark slate, and test before taking paid orders. |
 
-If you're still deciding on a machine, start with the [laser buying guide](../buying-guides/laser-buying-guide.md) or the [diode buying guide](../buying-guides/diode-buying-guide.md), and see [gear I use](../buying-guides/gear-we-use.md) for what I run in the shop.
+If you're still deciding on a machine, start with the [laser buying guide](../buying-guides/laser-buying-guide.md) or the [diode buying guide](../buying-guides/diode-buying-guide.md), and see [Lasers & gear](../buying-guides/gear-we-use.md) for what I run in the shop.
 
 ## 2. Finding your settings
 
@@ -61,7 +61,7 @@ For photos, use an image mode with **dithering** (Jarvis or Stucki work well in 
 ## 4. Tips and tricks
 
 - **Masking is usually unnecessary.** Clean the slate before and after with water and a microfiber cloth. Wipe off oils and dust before you start, since oils and fingerprints can change how the mark looks.
-- **Choose your slate carefully.** Natural slate varies, so pick **flat, uniform pieces**, or buy **pre-cut laser coaster blanks**. Test every new batch, even from the same seller. (I keep a slate coaster set in [gear I use](../buying-guides/gear-we-use.md#materials-supplies) if you want a place to start.)
+- **Choose your slate carefully.** Natural slate varies, so pick **flat, uniform pieces**, or buy **pre-cut laser coaster blanks**. Test every new batch, even from the same seller. (I keep a slate coaster set in [Lasers & gear](../buying-guides/gear-we-use.md#materials-supplies) if you want a place to start.)
 - **Speed before power.** Too much heat causes **flaking, melting, and that raised glassy texture**. If your mark looks bad, speed up first before adding more power.
 - **Boost contrast.** Oil the finished piece, or fill the engraving with **white or metallic acrylic paint** and wipe the face clean.
 - **Finish the back.** Stick **cork or felt pads** on coaster backs to protect furniture and hide any rough underside.
@@ -80,7 +80,7 @@ For photos, use an image mode with **dithering** (Jarvis or Stucki work well in 
 - [Laser types](../machines/laser-types.md)
 - [Focus and alignment](../machines/focus-and-alignment.md)
 - [Engraving a plaque](../projects/engraving-a-plaque.md)
-- [Laser buying guide](../buying-guides/laser-buying-guide.md) · [Gear I use](../buying-guides/gear-we-use.md)
+- [Laser buying guide](../buying-guides/laser-buying-guide.md) · [Lasers & gear](../buying-guides/gear-we-use.md)
 
 ## Sources and further reading
 

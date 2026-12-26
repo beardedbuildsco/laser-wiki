@@ -7,8 +7,17 @@
     { test: /(^|\.)amazon\.com$|(^|\.)amzn\.to$/, name: "amazon" },
     { test: /(^|\.)xtool\.com$/, name: "xtool" },
     { test: /(^|\.)1laser\.com$/, name: "onelaser" },
-    { test: /(^|\.)commarker\.com$/, name: "commarker" }
+    { test: /(^|\.)commarker\.com$/, name: "commarker" },
+    { test: /(^|\.)lensdigital\.com$/, name: "piburn" }
   ];
+  function isNonProductAffiliate(host, pathname) {
+    if (host === "wiki.1laser.com") return true;
+    if ((host === "1laser.com" || host.slice(-11) === ".1laser.com") &&
+        pathname.indexOf("/blogs/knowledge/") === 0) {
+      return true;
+    }
+    return false;
+  }
   document.addEventListener("click", function (e) {
     var a = e.target.closest && e.target.closest("a[href]");
     if (!a) return;
@@ -25,6 +34,7 @@
       gtag("event", "course_click", params);
       return;
     }
+    if (isNonProductAffiliate(host, url.pathname)) return;
     for (var i = 0; i < AFFILIATES.length; i++) {
       if (AFFILIATES[i].test.test(host)) {
         params.affiliate = AFFILIATES[i].name;

@@ -4,6 +4,9 @@ description: "The four laser types used in small shops: diode, CO2, fiber, and U
 
 # Laser types: diode, CO₂, fiber, and UV
 
+!!! tip "Still choosing a laser?"
+    If you have not picked a machine yet, start with the [laser buying guide](../buying-guides/laser-buying-guide.md) for CO₂ and shop machines, or the [diode laser buying guide](../buying-guides/diode-buying-guide.md) for a first diode.
+
 Not every “laser engraver” does the same job. The laser *type* is the **source** — what makes the beam and at what wavelength. The four you will hear about most are **diode**, **CO₂**, **fiber**, and **UV**. Wavelength decides what a machine can cut or mark, so picking the wrong type is the most expensive beginner mistake we see.
 
 Separately, every machine also has a **motion system** — how the beam gets moved around the work. That is **gantry** or **galvo**, and it is *not* a laser type. A fiber can be galvo, a CO₂ can be gantry or galvo, and so on. See [Galvo vs gantry](#galvo-vs-gantry) below.

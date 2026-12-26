@@ -1,13 +1,15 @@
 ---
-description: "Laser machines and shop supplies we actually use, including OneLaser CO2 lasers, air assist, maintenance parts, blanks, and tools."
+description: "Lasers and shop supplies we actually use, including OneLaser CO2 lasers, air assist, maintenance parts, blanks, and tools."
 ---
 
-# Laser gear & supplies we use
+# Lasers & gear
 
 Shop machines we partner on plus Amazon picks from our public [Bearded Builds storefront](https://www.amazon.com/shop/beardedbuildsco?tag=beardedbuilds-20) — air assist, maintenance parts, blanks, and shop tools that show up in real laser workflows. Listings change; confirm current specs and fit for *your* shop before you buy.
 
 !!! info "Affiliate disclosure"
-    Bearded Builds Co is a **OneLaser partner**. Machine links below include our affiliate referral (`sca_ref`) so we may earn a commission at **no extra cost to you**. Discount code used on our channel: `BEARDEDBUILDS`. Partner hub: [1laser.com/BEARDEDBUILDS](https://1laser.com/BEARDEDBUILDS). Some other links on this page are **Amazon affiliate links** using our Associates tag. **As an Amazon Associate I earn from qualifying purchases.**
+    Bearded Builds Co is a **OneLaser partner**. Machine links below include our affiliate referral (`sca_ref`) so we may earn a commission at **no extra cost to you**. Discount code used on our channel: `BEARDEDBUILDS`. Some other links on this page are **Amazon affiliate links** using our Associates tag. **As an Amazon Associate I earn from qualifying purchases.**
+
+[Shop OneLaser — code BEARDEDBUILDS](https://1laser.com/BEARDEDBUILDS){: .bb-buy-btn rel="nofollow sponsored" target="_blank" }
 
 <div class="bb-cta bb-cta--compact" markdown="1">
 **Course:** [Gear helps — Master LightBurn is how you actually earn with it.](https://course.beardedbuildsco.com/master-lightburn?utm_source=wiki&utm_medium=cta&utm_campaign=gear-we-use)
@@ -15,7 +17,7 @@ Shop machines we partner on plus Amazon picks from our public [Bearded Builds st
 
 Prices are omitted on purpose (they move constantly). Prefer the product title link, then double-check compatibility (controller, wattage, work area, rotary, etc.).
 
-## Laser machines (OneLaser)
+## Laser machines (OneLaser) {#laser-machines-onelaser}
 
 We partner with **OneLaser**. Links below include our referral; use code `BEARDEDBUILDS` for a discount when checkout accepts it. Compare current specs on each listing, and see the [laser buying guide](laser-buying-guide.md) for how to choose a machine family. After the machine is running, load the matching LightBurn starter library from [OneLaser material libraries](../lightburn/material-libraries.md) and test those entries on scrap.
 
@@ -34,6 +36,7 @@ We partner with **OneLaser**. Links below include our referral; use code `BEARDE
 
 ### Desktop & specialty
 
+- [OneLaser XT — 55W glass CO₂ desktop engraver/cutter](https://www.1laser.com/products/onelaser-xt-desktop-laser-machine?sca_ref=10053141.1zp8EjLd81){: rel="nofollow sponsored" target="_blank" } — Compact glass-tube desktop; 23.6″ × 11.8″ work area (per listing). Built-in water tank and pump.
 - [OneLaser XRF — 38W RF desktop CO₂ engraver/cutter](https://www.1laser.com/products/onelaser-xrf-desktop-laser-machine?sca_ref=10053141.1zp8EjLd81){: rel="nofollow sponsored" target="_blank" } — Compact RF metal-tube desktop; 24″ × 12″ work area (per listing).
 - [OneLaser VertiGo™ — 38W RF rotary laser for drinkware](https://www.1laser.com/products/vertigo-vertical-laser-engraver?sca_ref=10053141.1zp8EjLd81){: rel="nofollow sponsored" target="_blank" } — Vertical rotary-focused RF engraver built for tumblers, cups, and cylinders.
 
@@ -199,7 +202,8 @@ Structured LightBurn training from Bearded Builds — skip the scattered YouTube
 
 [**View the course →**](https://course.beardedbuildsco.com/master-lightburn?utm_source=wiki&utm_medium=cta&utm_campaign=gear-we-use){: .bb-cta__btn }
 
-- **OneLaser partner:** shop via our link [https://1laser.com/BEARDEDBUILDS](https://1laser.com/BEARDEDBUILDS) — code `BEARDEDBUILDS`
+[Shop OneLaser — code BEARDEDBUILDS](https://1laser.com/BEARDEDBUILDS){: .bb-buy-btn rel="nofollow sponsored" target="_blank" }
+
 - **Amazon storefront:** [amazon.com/shop/beardedbuildsco](https://www.amazon.com/shop/beardedbuildsco?tag=beardedbuilds-20){: rel="nofollow sponsored" target="_blank" }
 
 Also: [Shop custom plaques](https://beardedbuildsco.com) · [YouTube](https://www.youtube.com/@BeardedBuildsCo) · [Course hub](https://course.beardedbuildsco.com?utm_source=wiki&utm_medium=cta&utm_campaign=gear-we-use-hub)

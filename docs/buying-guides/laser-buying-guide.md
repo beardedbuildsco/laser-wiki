@@ -7,13 +7,15 @@ description: "Laser buying guide: match your materials, workspace, and budget to
 Buying a laser is less about chasing the highest watt number and more about matching **materials, workspace, and budget** to a machine family you can run safely every week.
 
 !!! info "Affiliate / partner disclosure"
-    Bearded Builds Co is a **OneLaser partner**. Some links on this page are affiliate links — if you buy through them, we may earn a commission at **no extra cost to you**. We only recommend partners we actually work with. Partner link: [https://1laser.com/BEARDEDBUILDS](https://1laser.com/BEARDEDBUILDS). Discount code used on our channel: `BEARDEDBUILDS`.
+    Bearded Builds Co is a **OneLaser partner**. Some links on this page are affiliate links — if you buy through them, we may earn a commission at **no extra cost to you**. We only recommend partners we actually work with. Discount code used on our channel: `BEARDEDBUILDS`.
+
+[Shop OneLaser — code BEARDEDBUILDS](https://1laser.com/BEARDEDBUILDS){: .bb-buy-btn rel="nofollow sponsored" target="_blank" }
 
 <div class="bb-cta bb-cta--compact" markdown="1">
 **Course:** [Buying the machine is step one — Master LightBurn is how you earn with it.](https://course.beardedbuildsco.com/master-lightburn?utm_source=wiki&utm_medium=cta&utm_campaign=laser-buying-guide)
 </div>
 
-This guide uses broad tiers and use cases. We deliberately avoid quoting street prices or naming specific models we have not verified for you — those change fast. Use this to shortlist a *type* and a *capability band*, then compare current listings yourself.
+This guide uses broad tiers and use cases. Street prices move fast, so treat the bands below as a way to shortlist a *type* and a *capability band*. When a CO₂ cabinet is the right fit, the [OneLaser lineup](#onelaser-partner) names the partner models we actually point people to.
 
 ## Before you spend a dollar
 
@@ -118,14 +120,33 @@ Priorities: CO₂ is usually the cleaner cutting choice for clear acrylic. Test 
 Priorities: fiber marking systems; understand field size on galvo units; fixture parts so every mark lands in focus.
 
 
-## OneLaser (partner)
+## OneLaser (partner) {#onelaser-partner}
 
-When a **CO₂ / production cabinet** is the right fit for your shop, we partner with **OneLaser**. Use our affiliate link and the discount code from our channel:
+When a **CO₂ / production cabinet** is the right fit for your shop, we partner with **OneLaser**. CO₂ recommendations on this wiki stay with OneLaser. Use our affiliate links and the discount code `BEARDEDBUILDS` when checkout accepts it.
 
-- Link: [https://1laser.com/BEARDEDBUILDS](https://1laser.com/BEARDEDBUILDS)
-- Code: `BEARDEDBUILDS`
+[Shop OneLaser — code BEARDEDBUILDS](https://1laser.com/BEARDEDBUILDS){: .bb-buy-btn rel="nofollow sponsored" target="_blank" }
 
-Compare current models and pricing on their site — we do not invent specs here. Pair any new machine with [ventilation and safety](../machines/ventilation-and-safety.md) and [Master LightBurn](https://course.beardedbuildsco.com/master-lightburn?utm_source=wiki&utm_medium=cta&utm_campaign=laser-buying-guide) so the investment earns.
+### OneLaser lineup
+
+Desktop X-Series (setup: [OneLaser X-Series](../reference/onelaser-x-series-setup.md)):
+
+- [OneLaser XT — 55 W glass CO₂](https://www.1laser.com/products/onelaser-xt-desktop-laser-machine?sca_ref=10053141.1zp8EjLd81){: rel="nofollow sponsored" target="_blank" } — compact glass-tube desktop; built-in water tank.
+- [OneLaser XRF — 38 W RF desktop CO₂](https://www.1laser.com/products/onelaser-xrf-desktop-laser-machine?sca_ref=10053141.1zp8EjLd81){: rel="nofollow sponsored" target="_blank" } — air-cooled RF metal-tube desktop.
+
+Hydra Gen2 (setup: [OneLaser Hydra Gen2](../reference/onelaser-hydra-setup.md)):
+
+- [Hydra 7 Gen2 — 70 W RF](https://www.1laser.com/products/hydra-7-gen-2-70w-rf-co2-dual-laser-machine?sca_ref=10053141.1zp8EjLd81){: rel="nofollow sponsored" target="_blank" }
+- [Hydra 9 Gen2 — CO₂/RF hybrid](https://www.1laser.com/products/hydra-9-gen-2-70w-rf-co2-dual-laser-machine?sca_ref=10053141.1zp8EjLd81){: rel="nofollow sponsored" target="_blank" }
+- [Hydra 13 Gen2 — CO₂/RF hybrid](https://www.1laser.com/products/hydra-13-gen-2-70w-rf-co2-dual-laser-machine?sca_ref=10053141.1zp8EjLd81){: rel="nofollow sponsored" target="_blank" }
+- [Hydra 16 Gen2 — CO₂/RF hybrid](https://www.1laser.com/products/hydra-16-gen-2-70w-rf-co2-dual-laser-machine?sca_ref=10053141.1zp8EjLd81){: rel="nofollow sponsored" target="_blank" }
+
+Cobra glass-tube cabinets (setup: [OneLaser Cobra](../reference/onelaser-cobra-setup.md)):
+
+- [Cobra 8 — 90 W](https://www.1laser.com/products/cobra-8-90w-co2-laser-engraver-cutter?sca_ref=10053141.1zp8EjLd81){: rel="nofollow sponsored" target="_blank" }
+- [Cobra 10 — 100 W](https://www.1laser.com/products/cobra-10-100w-co2-laser-engraver-cutter?sca_ref=10053141.1zp8EjLd81){: rel="nofollow sponsored" target="_blank" }
+- [Cobra 14 — 130 W](https://www.1laser.com/products/cobra-14-130w-co2-laser-engraver-cutter?sca_ref=10053141.1zp8EjLd81){: rel="nofollow sponsored" target="_blank" }
+
+The full machine list, plus shop supplies, lives on [Lasers & gear](gear-we-use.md). Pair any new machine with [ventilation and safety](../machines/ventilation-and-safety.md) and [Master LightBurn](https://course.beardedbuildsco.com/master-lightburn?utm_source=wiki&utm_medium=cta&utm_campaign=laser-buying-guide) so the investment earns.
 
 ## Software and ecosystem
 
@@ -157,7 +178,7 @@ We are not your compliance officer — verify regulations for your location.
 
 - [Diode laser buying guide](diode-buying-guide.md) — budget, mid-range, and xTool picks with current prices
 - [Finding customers](../business/finding-customers.md) — pick a customer lane before you buy for “everyone”
-- [Gear we use](gear-we-use.md) (Amazon affiliate picks from our storefront)
+- [Lasers & gear](gear-we-use.md) — OneLaser machines and Amazon shop supplies
 - [Laser types](../machines/laser-types.md)
 - [Ventilation and safety](../machines/ventilation-and-safety.md)
 - [LightBurn basics](../lightburn/lightburn-basics.md)
@@ -174,7 +195,7 @@ Structured LightBurn training from Bearded Builds — skip the scattered YouTube
 
 [**View the course →**](https://course.beardedbuildsco.com/master-lightburn?utm_source=wiki&utm_medium=cta&utm_campaign=laser-buying-guide){: .bb-cta__btn }
 
-- **OneLaser partner:** shop via our link [https://1laser.com/BEARDEDBUILDS](https://1laser.com/BEARDEDBUILDS) — code `BEARDEDBUILDS`
+[Shop OneLaser — code BEARDEDBUILDS](https://1laser.com/BEARDEDBUILDS){: .bb-buy-btn rel="nofollow sponsored" target="_blank" }
 
 Also: [Shop custom plaques](https://beardedbuildsco.com) · [YouTube](https://www.youtube.com/@BeardedBuildsCo) · [Course hub](https://course.beardedbuildsco.com?utm_source=wiki&utm_medium=cta&utm_campaign=laser-buying-guide-hub)
 </div>

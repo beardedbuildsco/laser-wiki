@@ -172,7 +172,7 @@ OneLaser aligns these at the factory. Their [light-path guide](https://www.1lase
 
 **Upgrades:** the [OneLaser Air Assist Control](https://www.1laser.com/products/air-assist-for-laser-engraver-cutter?sca_ref=10053141.1zp8EjLd81){: rel="nofollow sponsored" target="_blank" } switches automatically between low air for engraving and high air for cutting. I've also installed a Liberty Controls kit on my XRF: [video](https://youtu.be/0-u7x1t1lZ0).
 
-**Compressor gear:** see [Gear we use](../buying-guides/gear-we-use.md) for the regulator and hose I run.
+**Compressor gear:** see [Lasers & gear](../buying-guides/gear-we-use.md) for the regulator and hose I run.
 
 ### 9. Maintenance rhythm
 

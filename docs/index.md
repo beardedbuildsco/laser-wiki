@@ -6,6 +6,32 @@ description: "Free laser wiki from Bearded Builds Co: practical guides on machin
 
 Welcome. This is our free laser knowledge base — practical guides from the shop floor at [Bearded Builds Co](https://beardedbuildsco.com). We cut and engrave custom plaques and gifts every week, teach LightBurn, and share what we learn so you can get better results without wasting material.
 
+<div class="bb-first-laser" markdown="1">
+## Buying your first laser?
+
+Two short paths, depending on the machine you are shopping for.
+
+<div class="bb-first-laser__grid" markdown="1">
+<div class="bb-first-laser__path" markdown="1">
+<p class="bb-first-laser__label">Beginner diode ($200–$1,000)</p>
+
+Budget and mid-range diode machines, plus notable xTool models.
+
+[Diode laser buying guide](buying-guides/diode-buying-guide.md){: .bb-buy-btn }
+</div>
+<div class="bb-first-laser__path" markdown="1">
+<p class="bb-first-laser__label">CO₂ / OneLaser</p>
+
+Cabinet CO₂ machines for cutting acrylic and running a small shop.
+
+<div class="bb-buy-row" markdown="1">
+[Laser buying guide](buying-guides/laser-buying-guide.md){: .bb-buy-btn }
+[OneLaser lineup](buying-guides/gear-we-use.md#laser-machines-onelaser){: .bb-buy-btn .bb-buy-btn--secondary }
+</div>
+</div>
+</div>
+</div>
+
 <div class="bb-cta bb-cta--compact" markdown="1">
 **Course:** [Master LightBurn — structured training that shortcuts the learning curve.](https://course.beardedbuildsco.com/master-lightburn?utm_source=wiki&utm_medium=cta&utm_campaign=home)
 </div>
@@ -21,7 +47,7 @@ Use the search bar at the top (or press Ctrl+K / Cmd+K on most setups) to jump s
 | **LightBurn** | [LightBurn basics](lightburn/lightburn-basics.md) · [Material libraries](lightburn/material-libraries.md) |
 | **Troubleshooting** | [Common LightBurn errors](troubleshooting/common-lightburn-errors.md) · [CO₂ problems](troubleshooting/co2-common-problems.md) · [Fiber problems](troubleshooting/fiber-common-problems.md) |
 | **Safety** | [Eye safety & fire](safety/laser-eye-safety-and-fire.md) · [Common mistakes](common-mistakes.md) |
-| **Buying guides** | [Laser buying guide](buying-guides/laser-buying-guide.md) · [Gear we use](buying-guides/gear-we-use.md) |
+| **Buying guides** | [Laser buying guide](buying-guides/laser-buying-guide.md) · [Diode laser buying guide](buying-guides/diode-buying-guide.md) · [Lasers & gear](buying-guides/gear-we-use.md) |
 | **Projects** | [Engraving a plaque](projects/engraving-a-plaque.md) · [Rotary engraving](projects/rotary-engraving.md) |
 | **Business** | [Pricing laser work](business/pricing-laser-work.md) · [Finding customers](business/finding-customers.md) |
 | **Reference** | [Glossary](glossary.md) |

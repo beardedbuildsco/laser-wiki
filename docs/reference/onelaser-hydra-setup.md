@@ -133,7 +133,7 @@ The fan and duct come in the box.
 
 **Smart fan and pump control:** the controller's **Menu → External devices** has an intelligent mode that runs the pump and exhaust with start and end delays. I turn it off so both run at 100 % the whole time.
 
-For a regulator and quiet compressor, see [Gear we use](../buying-guides/gear-we-use.md).
+For a regulator and quiet compressor, see [Lasers & gear](../buying-guides/gear-we-use.md).
 
 **Watch:** [Hydra series Part 3 – How to Set Up a CO2 Laser Chiller, Exhaust & Air Pump](https://youtu.be/or8JsjOrjMM?t=146s) — stock air pump hookup at [2:26](https://youtu.be/or8JsjOrjMM?t=146s), external-devices smart mode at [12:27](https://youtu.be/or8JsjOrjMM?t=747s).
 

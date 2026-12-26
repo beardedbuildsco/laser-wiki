@@ -4,6 +4,9 @@ description: "A method for pricing laser work, covering materials, labor, machin
 
 # Pricing laser work
 
+!!! tip "Still choosing a laser?"
+    If you have not picked a machine yet, start with the [laser buying guide](../buying-guides/laser-buying-guide.md) for CO₂ and shop machines, or the [diode laser buying guide](../buying-guides/diode-buying-guide.md) for a first diode.
+
 Underpricing is how laser hobbies stay hobbies forever. This page is a **method** for building prices — not a list of “the market rate” numbers. Markets differ by city, niche, and whether you sell on Etsy, Shopify, wholesale, or local pickup.
 
 <div class="bb-cta bb-cta--compact" markdown="1">

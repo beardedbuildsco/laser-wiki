@@ -100,7 +100,7 @@ The manual says to connect an **air assist pump** to the machine's air intake wi
 
 **What to plan for:** your own pump, or better, a compressor with a regulator. The Cobra's Smart Dual Air-Assist switches between low and high air on its own. The pump runs only during jobs and shuts off 15 seconds after.
 
-**Add-on:** the [OneLaser Air Assist Control](https://www.1laser.com/products/air-assist-for-laser-engraver-cutter?sca_ref=10053141.1zp8EjLd81){: rel="nofollow sponsored" target="_blank" } is available. For compressor gear, see [Gear we use](../buying-guides/gear-we-use.md).
+**Add-on:** the [OneLaser Air Assist Control](https://www.1laser.com/products/air-assist-for-laser-engraver-cutter?sca_ref=10053141.1zp8EjLd81){: rel="nofollow sponsored" target="_blank" } is available. For compressor gear, see [Lasers & gear](../buying-guides/gear-we-use.md).
 
 ### 6. Start-up order
 
